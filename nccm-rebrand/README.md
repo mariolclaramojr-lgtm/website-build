@@ -14,7 +14,7 @@ Ink, paper, fonts unchanged. Global CSS reads the Global Colors, so no CSS edits
 
 Logo lockups (this folder) are built from the client's NCCM badge + Manrope wordmark:
 `nccm-logo-white.png` (media 695, dark headers + footer), `nccm-logo-dark.png` (694, sticky/solid headers),
-`nccm-icon-512.png` (693, for Site Icon — set manually in WP Admin).
+`nccm-icon-512.png` (693, full badge), `nccm-favicon-512.png` (755, simplified mark used as Site Icon + Pro favicon/touch/tile icons).
 
 ## Changed on the site
 - Headers 585, 586, 496 and footer 587: logo, alt text, footer copy, contact details, wordmark "NEW CREATION".

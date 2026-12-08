@@ -27,3 +27,13 @@ Logo lockups (this folder) are built from the client's NCCM badge + Manrope word
 - 14 church photos uploaded (media 687–703) with corrected alt text.
 
 Every page/layout/component write was backed up by CSMCP (`cs_list_backups` / `cs_restore_backup`).
+
+## Round 2 — client photos & events (Dec 8)
+- 20 client photos uploaded (media 758–777) and placed across Home (hero now a photo, not stock video), banners on
+  About/Events/Plan Your Visit/Give/Sermons/Watch Live/Get Connected/Thank You, Ministries sections, closing CTA and
+  Give Online components. Ministries › Evangelism button links to the YouTube Shorts (street outreach).
+- Events: Sunday Service (Sun 11:30AM–2PM), Tuesday Bible Study (6:30–8:30PM), Friday Discipleship (7–8:30PM), weekly,
+  location "New Creation In Christ Church" (mec_location 34). Demo events trashed.
+- Removed the Hayford favicon override from global JS (x_custom_scripts) — it replaced the Site Icon in the browser.
+- get-connected menu items: restored arrow icons (meta menu-item-anchor_graphic_icon = arrow-right).
+- Not yet used: 7 Drive photos over 10 MB and the 199 MB "Only You Jesus (Prayer).mp4" (connector download limit).

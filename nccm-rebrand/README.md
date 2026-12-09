@@ -37,3 +37,9 @@ Every page/layout/component write was backed up by CSMCP (`cs_list_backups` / `c
 - Removed the Hayford favicon override from global JS (x_custom_scripts) — it replaced the Site Icon in the browser.
 - get-connected menu items: restored arrow icons (meta menu-item-anchor_graphic_icon = arrow-right).
 - Not yet used: 7 Drive photos over 10 MB and the 199 MB "Only You Jesus (Prayer).mp4" (connector download limit).
+
+## Round 3 — NCCC logo & congregation photo (Dec 9)
+- Client sent the badge with "NCCC" (New Creation In Christ Church) replacing "NCCM". New files: `nccc-logo-white.png` (779),
+  `nccc-logo-dark.png` (780), `nccc-icon-512.png` (781), `nccc-favicon-512.png` (782). Swapped in headers 585/586/496,
+  footer 587, Site Icon, and Pro favicon/touch/tile options. The `nccm-*` files are kept for history only.
+- Congregation photo (783, IMG_0791) replaces the stock Hayford welcome video on Plan Your Visit › "Welcome to church".

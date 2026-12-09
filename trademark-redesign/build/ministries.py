@@ -98,5 +98,7 @@ b1.update(button("Contact Us", "mailto:hello@trademark.church", "light")); b1["a
 b2.update(button("Plan Your Visit", "/new-here", "ghost")); b2["anchor_padding"] = "15px 44px 15px 44px"
 
 tree = [hero, kids, youth, groups, cta]
+# Elements copied from the old page carry "google:inter"; point them at the global Body font instead.
+tree = json.loads(json.dumps(tree, ensure_ascii=False).replace('"google:inter"', '"%s"' % INTER))
 json.dump(tree, open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(json.dumps(tree, ensure_ascii=False, separators=(",", ":"))))

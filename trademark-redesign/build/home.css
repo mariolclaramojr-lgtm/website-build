@@ -13,11 +13,12 @@
 /* Cards */
 .tm-card{overflow:hidden;flex:0 0 auto}
 .tm-card__body{flex:1 1 auto}
-/* Next steps: horizontal scroller, bleeds to the right edge */
-.tm-scroller{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;
-  margin-right:calc(50% - 50vw);padding-right:56px}
-.tm-scroller > .tm-card{scroll-snap-align:start;width:300px}
-@media (max-width:767px){.tm-scroller{padding-right:20px}.tm-scroller > .tm-card{width:80vw;max-width:300px}}
+/* Next steps: full-bleed strip, no visible scrollbar; home.js centres it on load */
+.tm-scroller{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;
+  width:100vw;margin-left:calc(50% - 50vw);padding:0 20px 4px 20px;justify-content:safe center}
+.tm-scroller::-webkit-scrollbar{display:none}
+.tm-scroller > .tm-card{scroll-snap-align:center;width:270px}
+@media (max-width:767px){.tm-scroller > .tm-card{width:78vw;max-width:270px}}
 /* Next Gen: three equal cards, stack on phones */
 .tm-gen-cards > .tm-card{flex:1 1 0;min-width:0}
 @media (max-width:979px){.tm-gen-cards{flex-direction:column}.tm-gen-cards > .tm-card{flex:0 0 auto;width:100%}}

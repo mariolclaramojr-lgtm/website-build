@@ -42,6 +42,24 @@ def card(img, title_txt, body, btn, dark=False, width="300px"):
                layout_div_width=width,
                **{"class": "tm-card"})
 
+def step_card(img, title_txt, body, btn):
+    """Next Steps card (design: narrow white card, near-square photo, medium title, small copy)."""
+    inner = div([headline(title_txt, tag="h3", size="24px", weight="500", color=INK, lh="1.15"),
+                 text(f"<p>{body}</p>", size="13px", lh="1.5", color=DGREY),
+                 div([btn], title="Button", layout_div_margin="auto 0px 0px 0px")],
+                title="Card Text", direction="column", gap="10px", align="flex-start",
+                layout_div_padding="22px 22px 26px 22px", **{"class": "tm-card__body"})
+    return div([image(img, height="270px", radius="0px", title="Photo", resp_h=[None, None, None, None, None]),
+                inner],
+               title=f"Card · {title_txt}", direction="column", gap="0px",
+               layout_div_bg_color=WHITE, layout_div_border_radius="24px", layout_div_width="270px",
+               **{"class": "tm-card"})
+
+def step_btn(label, href):
+    b = small_btn(label, href)
+    b.update({"anchor_padding": "8px 14px 8px 14px", "anchor_primary_font_size": "11px"})
+    return b
+
 tree = []
 
 # ---------- 1. Hero ----------
@@ -95,25 +113,26 @@ tree.append(section([row([column([video], title="Video"),  # no flexbox: a flex 
                     "3. Latest Message"))
 
 # ---------- 4. Next steps ----------
-steps = [
-    (959, "Membership", "Make Trademark your home over dinner with Pastor Landon and the team.", "Learn More", "/next-steps/#membership"),
-    (960, "Join a Group", "Life is better together. Groups are where friendships form and faith grows.", "Find a Group", "/next-steps/#groups"),
-    (961, "Water Baptism", "Go all in. When you do, we go all in celebrating with you.", "Sign Up", "/next-steps/#baptism"),
-    (962, "Start Serving", "Find the intersection of your gifts and someone else’s need.", "Join a Team", "/next-steps/#serve"),
-    (963, "Start Giving", "Generosity is not about an amount. It is about the heart behind it.", "Give", "/give"),
+steps = [  # copy from Homepage.png
+    (959, "Membership", "Membership is about becoming an active part of the church. Trademark is a place where you can belong, serve, and grow in maturity as a follower of Christ.", "Learn More", "/next-steps/#membership"),
+    (960, "Join a Group", "From the very start, the Church has lived this way of life, and Trademark Groups are designed to help you connect and grow spiritually.", "Find a Group", "/next-steps/#groups"),
+    (961, "Water Baptism", "When you surrender your life to Jesus, the Bible calls your first step to be baptized — a public declaration of your salvation.", "Sign Up", "/next-steps/#baptism"),
+    (962, "Start Serving", "Trademark Teams are the heart of our church. Join us and start making an impact with your time and talents!", "Join a Team", "/next-steps/#serve"),
+    (963, "Start Giving", "We believe generosity is an act of worship. As we give, we express gratitude for all God has given us and take part in what He’s doing through Trademark Church.", "Give", "/give"),
 ]
 tree.append(section([
     row([column([
         pill("Start Here"),
-        headline("Take Your Next Step", align="center", resp={"text_font_size": [None, "40px", "52px", None, None]}),
+        headline("Take Your Next Step", align="center", weight="500", resp={"text_font_size": [None, "40px", "52px", None, None]}),
         text("<p>Whether you're looking to make Trademark your church home, find community, take a step in faith, "
              "serve others, or grow in generosity, there's a next step for you. Wherever you are in your journey, "
              "we'd love to help you take it.</p>", size="16px", lh="1.6", color=DGREY, align="center",
              width="640px", resp={"text_width": [None, None, "auto", None, None]}),
     ], title="Intro", layout_column_flexbox=True, layout_column_flex_direction="column",
        layout_column_flex_align="center", layout_column_flex_gap="18px")], layout="100%", title="Intro"),
-    row([column([div([card(i, t, b, small_btn(l, h)) for i, t, b, l, h in steps],
-                      title="Card Scroller", gap="20px", wrap=False, align="stretch",
+    # full-bleed strip, centred on load by page JS (cards cut off at both edges, as in the design)
+    row([column([div([step_card(i, t, b, step_btn(l, h)) for i, t, b, l, h in steps],
+                      title="Card Scroller", gap="32px", wrap=False, align="stretch",
                       **{"class": "tm-scroller"})], title="Cards")],
         layout="100%", width="1162px", title="Cards", layout_row_margin="56px auto 0px auto"),
 ], "4. Next Steps", section_bg_color=LGREY))

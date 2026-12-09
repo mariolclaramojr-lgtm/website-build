@@ -16,7 +16,7 @@ left["title"] = "Text"; right["title"] = "Quick Facts"
 bc, h1, lede = left["_modules"]
 bc.update({"breadcrumbs_links_color": "rgba(255,255,255,0.6)", "breadcrumbs_links_color_alt": WHITE,
            "breadcrumbs_text_color": "rgba(255,255,255,0.6)", "breadcrumbs_delimiter_color": "rgba(255,255,255,0.6)"})
-h1.update({"text_content": "Get Connected", "text_font_family": SAT, "text_font_weight": "300",
+h1.update({"text_content": "Get Connected", "text_font_family": SAT, "text_font_weight": "400",
            "text_font_size": "96px", "text_letter_spacing": "-0.03em", "text_line_height": "0.95",
            "text_text_color": WHITE})
 h1.pop("text_text_transform", None)
@@ -86,7 +86,7 @@ cta["section_bg_advanced"] = False
 crow = cta["_modules"][0]; crow["title"] = "Content"; crow["layout_row_width"] = "960px"; crow["layout_row_margin"] = "0px auto 0px auto"
 ccol = crow["_modules"][0]; ccol["title"] = "Box"; ccol["layout_column_border_radius"] = "20px"
 ch, ct, cb = ccol["_modules"]
-ch.update({"text_font_family": SAT, "text_font_weight": "300", "text_font_size": "56px",
+ch.update({"text_font_family": SAT, "text_font_weight": "400", "text_font_size": "56px",
            "text_letter_spacing": "-0.02em", "text_line_height": "1.05", "text_width": "640px"})
 ch.pop("text_text_transform", None)
 ch["_bp_data4_4"] = {"text_font_size": [None, "36px", "48px", None, None], "text_width": ["300px", "auto", "auto", None, None]}

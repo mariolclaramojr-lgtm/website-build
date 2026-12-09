@@ -16,7 +16,7 @@ def bp(**kw):
     """Responsive values: bp(text_font_size=[xs, sm, md, None, None])"""
     return {"_bp_data4_4": kw} if kw else {}
 
-def headline(text, tag="h2", font=SAT, size="64px", weight="300", color=INK, ls="-0.02em",
+def headline(text, tag="h2", font=SAT, size="64px", weight="400", color=INK, ls="-0.02em",
              lh="1.05", align=None, transform=None, title=None, resp=None, margin="0px 0em 0em 0em", **extra):
     e = {"_type": "headline", "_bp_base": "4_4", "text_content": text, "text_tag": tag,
          "text_font_family": font, "text_font_size": size, "text_font_weight": weight,

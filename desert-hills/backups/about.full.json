@@ -1,0 +1,2757 @@
+{
+    "id": 628,
+    "tree": [
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Hero",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "calc(126px + clamp(64px, 9vw, 150px)) 0px clamp(56px, 7vw, 96px) 0px",
+            "section_bg_advanced": true,
+            "bg_lower_type": "image",
+            "bg_lower_image": "456:full",
+            "bg_lower_image_size": "cover",
+            "bg_lower_image_position": "center",
+            "bg_lower_image_repeat": "no-repeat",
+            "bg_upper_type": "color",
+            "bg_upper_color": "rgba(12, 15, 20, 0.8)",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Text",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "About Desert Hills",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(46px, 7.4vw, 104px) * 0.24)",
+                                    "layout_div_max_width": "1100px",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Glorifying Christ,",
+                                            "text_tag": "h1",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(46px, 7.4vw, 104px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "together.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(46px, 7.4vw, 104px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "For more than 50 years, Desert Hills has ministered to the greater Phoenix area, committed to loving God, serving one another, and reaching the world with the good news of Jesus' death and resurrection for sinners.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "text_max_width": "34em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Jump Links",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "12px 0px",
+            "section_border_width": "0px 0px 1px 0px",
+            "section_border_style": "solid",
+            "section_border_color": "global-color:dh-line",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Links",
+                    "layout_row_layout": "25% 75%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "6px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Label",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "About",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-navy",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Links",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Links",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "4px",
+                                    "layout_div_flex_justify": "flex-end",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Mission & Values",
+                                            "anchor_href": "#mission",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Beliefs",
+                                            "anchor_href": "#beliefs",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Leadership",
+                                            "anchor_href": "#leadership",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "History",
+                                            "anchor_href": "#history",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Contact",
+                                            "anchor_href": "#contact",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_flex_justify": [
+                                            null,
+                                            null,
+                                            "flex-start",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "1. Mission & Values",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "mission",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Mission & Values",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Our",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "calling.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Everything we do flows from three commands of Christ: love God, serve one another, and reach the world.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Love God",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "01",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "heart",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Love God",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "“You shall love the Lord your God with all your heart, and with all your soul, and with all your mind” (Matt 22:37). We grow in the grace and knowledge of Christ through expositional preaching, small groups, Sunday school and any time we speak God's Word to one another. The goal of our teaching is love (1 Tim 1:5).",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Serve One Another",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "02",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "hand-holding-heart",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Serve One Another",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "“Serve one another through love” (Gal 5:13). Genuine love for other believers is expressed in loving service. Our ministries give us many opportunities each week to show that love by caring for all of Christ's people.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Reach the World",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "03",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "earth-americas",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Reach the World",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "The most loving thing we can do for our neighbors is tell them the gospel of Christ. Jesus commissioned us to make disciples of all nations (Matt 28:19–20), so we pursue local outreach across the Phoenix metro and support missions around the world.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "2. Beliefs",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "beliefs",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "FAQ",
+                    "layout_row_layout": "40% 60%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Side (sticky)",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_position": "sticky",
+                                    "layout_div_top": "120px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "What We Believe",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "13px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.16em",
+                                            "text_text_color": "global-color:dh-blue",
+                                            "text_margin": "0em 0em 1.25em 0em",
+                                            "text_text_transform": "uppercase",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent Heading",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_flex_align": "baseline",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_gap": "0px calc(clamp(40px, 4.4vw, 64px) * 0.24)",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Heading",
+                                                    "text_content": "Grounded in",
+                                                    "text_tag": "h2",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.04em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Accent",
+                                                    "text_content": "the Word.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "dhAccentSerif01",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_style": "italic",
+                                                    "text_font_size": "calc(clamp(40px, 4.4vw, 64px) * 1.08)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-clay",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "We believe the Bible alone, in its 66 books, is God's infallible, inerrant and sufficient Word. Our Statement of Faith safeguards the unity and integrity of the church.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "19px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_margin": "1.3em 0em 0em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Chips",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "8px",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "1.6em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Scripture alone",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_bg_color": "global-color:dh-white",
+                                                    "text_padding": "0.6em 1.1em",
+                                                    "text_border_radius": "999px",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.5em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Grace alone",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_bg_color": "global-color:dh-white",
+                                                    "text_padding": "0.6em 1.1em",
+                                                    "text_border_radius": "999px",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.5em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Faith alone",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_bg_color": "global-color:dh-white",
+                                                    "text_padding": "0.6em 1.1em",
+                                                    "text_border_radius": "999px",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.5em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Christ alone",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_bg_color": "global-color:dh-white",
+                                                    "text_padding": "0.6em 1.1em",
+                                                    "text_border_radius": "999px",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.5em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Buttons",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "14px",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "2.2em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "button",
+                                                    "_bp_base": "4_4",
+                                                    "anchor_text_primary_content": "Download Statement of Faith",
+                                                    "anchor_href": "https://rrdeserthillsc.wpenginepowered.com/wp-content/uploads/2026/10/Statement-of-faith-scaled-1.jpg",
+                                                    "anchor_blank": true,
+                                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "anchor_primary_font_weight": "fw-bold",
+                                                    "anchor_primary_font_size": "15px",
+                                                    "anchor_primary_letter_spacing": "-0.005em",
+                                                    "anchor_primary_text_color": "global-color:dh-white",
+                                                    "anchor_primary_text_color_alt": "global-color:dh-white",
+                                                    "anchor_bg_color": "global-color:dh-navy",
+                                                    "anchor_bg_color_alt": "global-color:dh-ink",
+                                                    "anchor_padding": "1.1em 1.85em",
+                                                    "anchor_border_radius": "999px",
+                                                    "anchor_text_margin": "0px",
+                                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                                    "anchor_box_shadow_color": "transparent",
+                                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                                    "effects_alt": true,
+                                                    "effects_type_alt": "transform",
+                                                    "effects_transform_alt": "translate(0px, -3px)",
+                                                    "effects_duration": "400ms",
+                                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                                    "anchor_graphic": true,
+                                                    "anchor_graphic_icon": "download",
+                                                    "anchor_graphic_icon_alt": "download",
+                                                    "anchor_graphic_icon_font_size": "0.95em",
+                                                    "anchor_graphic_icon_color": "global-color:dh-white",
+                                                    "anchor_graphic_icon_color_alt": "global-color:dh-white",
+                                                    "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                                    "anchor_flex_direction": "row-reverse",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_position": [
+                                            "relative",
+                                            "relative",
+                                            "relative",
+                                            null,
+                                            null
+                                        ],
+                                        "layout_div_top": [
+                                            "auto",
+                                            "auto",
+                                            "auto",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "accordion",
+                                    "_bp_base": "4_4",
+                                    "title": "FAQ Accordion",
+                                    "accordion_grouped": true,
+                                    "accordion_item_spacing": "0px",
+                                    "accordion_item_bg_color": "transparent",
+                                    "accordion_item_border_radius": "0px",
+                                    "accordion_item_box_shadow_dimensions": "!0em 0em 0em 0em",
+                                    "accordion_item_border_width": "0px 0px 1px 0px",
+                                    "accordion_item_border_style": "solid",
+                                    "accordion_item_border_color": "global-color:dh-line",
+                                    "accordion_border_width": "1px 0px 0px 0px",
+                                    "accordion_border_style": "solid",
+                                    "accordion_border_color": "global-color:dh-line",
+                                    "accordion_header_bg_color": "transparent",
+                                    "accordion_header_bg_color_alt": "transparent",
+                                    "accordion_header_padding": "24px 0px",
+                                    "accordion_header_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "accordion_header_font_weight": "fw-bold",
+                                    "accordion_header_font_size": "19px",
+                                    "accordion_header_letter_spacing": "-0.015em",
+                                    "accordion_header_text_color": "global-color:dh-ink",
+                                    "accordion_header_text_color_alt": "global-color:dh-blue",
+                                    "accordion_header_indicator_type": "icon",
+                                    "accordion_header_indicator_icon": "plus",
+                                    "accordion_header_indicator_rotation_end": "45deg",
+                                    "accordion_header_content_reverse": true,
+                                    "accordion_header_content_spacing": "24px",
+                                    "accordion_header_indicator_font_size": "15px",
+                                    "accordion_header_indicator_width": "40px",
+                                    "accordion_header_indicator_height": "40px",
+                                    "accordion_header_indicator_color": "global-color:dh-ink",
+                                    "accordion_header_indicator_color_alt": "global-color:dh-blue",
+                                    "accordion_content_padding": "0px 56px 26px 0px",
+                                    "accordion_content_border_width": "0px",
+                                    "accordion_content_font_family": "H8ac4P2nc985hfvLdT",
+                                    "accordion_content_font_size": "16.5px",
+                                    "accordion_content_line_height": "1.75",
+                                    "accordion_content_text_color": "global-color:dh-muted",
+                                    "_modules": [
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "I. Preamble",
+                                            "accordion_item_content": "<p>Since a statement of faith is a human attempt to systematize the teachings of divine revelation, it is not infallible. However, it does serve to safeguard the unity and integrity of the church. The members of DHBC agree without mental reservation to the following truths.</p>",
+                                            "accordion_item_starts_open": true,
+                                            "title": "I. Preamble",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 63
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "II. The Scriptures",
+                                            "accordion_item_content": "<p>We believe that the Bible alone in its 66 books is God’s infallible, inerrant, and sufficient Word (Psalms119:128, 160; 2 Peter 1:20-21), given to be the rule of faith and life. It is inspired in all its parts equally, and verbally inspired in every word (2 Timothy 3:16). Because the Scriptures are the Word of God, they are the authority over all human knowledge and every human activity. The Word of God is the means the Holy Spirit uses to cause a person to be born again (1 Peter 1:23). The Scriptures are sufficient to equip the believer to honor God in every circumstance in this life (2 Timothy 3:17).</p>",
+                                            "title": "II. The Scriptures",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 64
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "III. God",
+                                            "accordion_item_content": "<p>We believe that there is only one living and true God (Deuteronomy 6:4; Isaiah 45:5-7; 1 Corinthians 8:4), an infinite, all knowing Spirit (John 4:24), perfect in all His attributes, one in essence, eternally existing in three Persons—Father, Son, and Holy Spirit (Matthew 28:19; 2 Corinthians 13:14)—each equally deserving worship and obedience.</p>",
+                                            "title": "III. God",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 65
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "IV. God the Father",
+                                            "accordion_item_content": "<p>We believe that God the Father is the absolute sovereign ruler of the universe (Psalm 115:3). He is Father within the Trinity (Hebrews 1:5). He is also the Father of all mankind by creation (Ephesians 4:6), but He is only the spiritual Father of those who believe in Christ for salvation (John 8:34-47). God the Father is the Creator of all things (Genesis 1:1-31; Ephesians 3:9), with dominion over all (1 Chronicles 29:11).</p>",
+                                            "title": "IV. God the Father",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 66
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "V. God the Son",
+                                            "accordion_item_content": "<p>We believe that Jesus Christ is God the Son (Luke 22:70). As the Son of God He is co-eternal and coequal with the Father, possessing all the divine excellencies, and being in very nature God (John 10:30; Titus 2:13; Hebrews 1:2). He became a human being at the incarnation, being conceived by the Holy Spirit (Luke 1:35) and born of the virgin Mary (Matthew 1:23, 25). He became truly man while maintaining all the fullness of deity in bodily form (John 1:1, 14; Colossians 2:9) and so became the God-man. Jesus lived a sinless life (Hebrews 7:26), and He offered Himself as a sacrifice for sins (Hebrews 10:10, 12), securing salvation for all who would believe (John 1:12). His death was a substitutionary atonement for sinners (2 Corinthians 5:21). The redemption of believers was accomplished through the shedding of His blood (Romans 5:9), His death (2 Corinthians 5:14-15), and His bodily resurrection (1 Corinthians 15:14, 20). Jesus is now at the right hand of the Father interceding for His people (Hebrews 1:3). He is the only mediator between God and man (1 Timothy 2:5), and the Head of His body, the church (Ephesians 1:22; 5:23; Colossians 1:18).</p>",
+                                            "title": "V. God the Son",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 67
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "VI. God the Holy Spirit",
+                                            "accordion_item_content": "<p>We believe that the Holy Spirit is co-eternal and co-equal in all of His divine attributes and being with the Father and the Son (Matthew 28:19; Acts 5:3-4; 28:25-26; 1 Corinthians 12:4-6; 2 Corinthians 13:14). He is a person with all of the characteristics of personhood, including intellect (1 Corinthians 2:10-11), emotions (Ephesians 4:30), and will (1 Corinthians 12:11). The Holy Spirit came to convict the world of sin, righteousness, and judgment (John 16:8-11), to give life to those who are in Christ (Romans 8:10-11), to conform them to the image of Christ (2 Corinthians 3:18), and to glorify the Lord Jesus Christ (John 16:14). He brings about the new birth (John 3:5-8; 1 Corinthians 2:10; 2 Corinthians 3:6), baptizes all believers into the body of Christ (1 Corinthians 12:13) and indwells believers from the moment of conversion (Romans 8:9), sanctifies believers (2 Corinthians 3:17-18), empowers believers for service (1 Peter 4:11), intercedes for believers (Romans 8:26-27), and seals them until the day of redemption (Ephesians 1:13). The Holy Spirit has given a variety of gifts, service, and activities to the church for the common good (1 Corinthians 12:4-7). All gifts, acts of service, and activities which the Spirit gives are to be used for the common good and ruled by the law of love (1 Corinthians 13; 14:12).</p>",
+                                            "title": "VI. God the Holy Spirit",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 68
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "VII. Creation",
+                                            "accordion_item_content": "<p>We believe that the account of creation in Genesis is a literal, historical account of the creation of the heavens and the earth (Genesis 1:5, 8, 13, 19, 23, 31; Exodus 20:11). God directly created all animals and man without any evolutionary process. He created each tree, plant, and animal after its own kind, and He created man in the image of God (Genesis 1:12, 21-22, 24-27). Adam and Eve were literal, historical people (Genesis 5:3-5; Romans 5:12-21; 1 Timothy 2:13-14).</p>",
+                                            "title": "VII. Creation",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 69
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "VIII. Man",
+                                            "accordion_item_content": "<p>We believe that man was created on the sixth day of creation in the image and likeness of God, not from any evolutionary process but as an immediate creative act (Genesis 1:26-27; 2:7; James 3:9). Man was created free from sin. He was created with a rational nature, intelligence, and will. He therefore has a moral responsibility to God (Genesis 2:15-25). Adam’s sin against the commandment of God brought the penalty of spiritual and physical death to the human race (Genesis 2:17; 3:1-19; 5:1-31; Romans 6:23; Ephesians 2:1-3). Human beings thus became sinners by nature and by choice and incurred the just wrath of God (Ephesians 2:1-3). All have sinned (Romans 3:23) and apart from Christ are slaves of sin (Romans 6:17), dead in trespasses and sins (Ephesians 2:1), and unable to please God (Romans 8:7-8). Man’s salvation is thus wholly by the grace of God through faith in Jesus Christ (Ephesians 2:8-9).</p>",
+                                            "title": "VIII. Man",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 70
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "IX. Salvation",
+                                            "accordion_item_content": "<p>We believe that salvation is by grace alone through faith alone (Ephesians 2:8-9) in the person and work of Jesus Christ (John 20:30-31), and that no one is or can be justified by works of any kind (Romans 3:20). The sinner’s salvation consists of regeneration, justification, sanctification, and glorification.</p>",
+                                            "title": "IX. Salvation",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 71
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "X. Regeneration",
+                                            "accordion_item_content": "<p>We believe that regeneration is the sovereign act of the Spirit of God by which He imparts spiritual life to a person (Ezekiel 36:26-27; John 1:13; 3:3-8; Titus 3:5; James 1:18). It is a one-time event that is instantaneous (John 1:13; Colossians 2:13; James 1:18). Regeneration will be seen in a person’s life through their faith and the works that faith produces (Galatians 5:6; James 2:14-26).</p>",
+                                            "title": "X. Regeneration",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 72
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XI. Justification",
+                                            "accordion_item_content": "<p>We believe that justification is God’s act of declaring a sinner righteous through the sinner’s faith in Jesus (Romans 3:28). Justification is by faith alone apart from any works (Romans 3:28). We teach that justification is a gift of God’s grace (Romans 3:24; Ephesians 2:8), so that no one may boast before God for contributing anything to his own salvation (Romans 3:27; Ephesians 2:9). Justification is based solely upon the righteousness of Jesus Christ imputed to the sinner through faith (2 Corinthians 5:21).</p>",
+                                            "title": "XI. Justification",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 73
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XII. Sanctification",
+                                            "accordion_item_content": "<p>We believe that sanctification is the process by which the believer is conformed to the image of Christ (Romans 8:29). While the believer is declared righteous in Christ (justification) through faith, he still battles temptation, sin, and the flesh (Romans 7:25; 1 Corinthians 10:12-13). Every believer is in the process of sanctification, which is learning to overcome temptation, sin, and the flesh by faith(2 Corinthians 3:18). Sanctification is a work performed in the believer by the Holy Spirit (Romans 8:9-13; 2 Corinthians 3:18; Philippians 2:13)</p>",
+                                            "title": "XII. Sanctification",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 74
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XIII. Glorification",
+                                            "accordion_item_content": "<p>We believe that all believers will someday be glorified with Christ (Romans 8:30). This glorification will result in receiving a new body which is imperishable, glorified, and spiritual (1 Corinthians 15:42-44). All believers are eternally secure because they have been sealed by the Holy Spirit for this day of redemption in which all believers will be glorified (Ephesians 1:13-14).</p>",
+                                            "title": "XIII. Glorification",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 75
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XIV. The Church",
+                                            "accordion_item_content": "<p>We believe that the church is the body of Christ (Colossians 1:24). Jesus Christ is the Head of the church with all authority, power, sovereignty, and supremacy over it (Ephesians 5:23-32; Colossians 1:18). The members of the body of Christ, the church, are all of those who have received Jesus by faith (Ephesians 2:11-3:6). The purpose of the church is to glorify God (Ephesians 3:21; Revelation 1:6) through worshipping Him (Romans 12:1), fulfilling the Great Commission (Matthew 28:18-20; Ac 1:8), participating in baptism and the Lord’s Supper (Acts 2:41-42; 1 Corinthians 11:23-26), and building itself up in the faith in love (Ephesians 4:11-16). The church has two ordinances – baptism and the Lord’s Supper. Jesus commanded His disciples to baptize all new disciples in the name of the Father, the Son, and the Holy Spirit (Matthew 28:18-20). The Lord’s Supper is to be done by partaking of the bread and the cup of the New Covenant (1 Corinthians 11:24-25). The bread and the cup are symbolic elements of the body and blood of the Lord, but they are not themselves the actual body and blood of the Lord, nor do they become the actual body and blood of the Lord as they are used in the Lord’s Supper.</p>",
+                                            "title": "XIV. The Church",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 76
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XV. Angels",
+                                            "accordion_item_content": "<p>We believe that holy angels are created beings and therefore not to be worshiped. They were created by God to serve and worship Him (Luke 2:9-14; Hebrews 1:6-7, 14; Revelation 5:11-14; 19:10; 22:8-9).</p>",
+                                            "title": "XV. Angels",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 77
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XVI. Fallen Angels (Satan and Demons)",
+                                            "accordion_item_content": "<p>We believe that Satan is a created angel who brought sin into existence by rebelling against his Creator (Isaiah 14:12-17; Ezekiel 28:11-19). Some angels followed Satan in his rebellion and also fell into sin (Matthew 25:41; Revelation 12:1-12). Satan is the open and declared enemy of God and man (Isaiah 14:13-14; Matthew 4:1-11; Revelation 12:9-10) who will ultimately be crushed by God and eternally punished in the Lake of Fire (Matthew 25:41; Revelation 20:10).</p>",
+                                            "title": "XVI. Fallen Angels (Satan and Demons)",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 78
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XVII. Death",
+                                            "accordion_item_content": "<p>We believe that when a believer dies, his soul passes immediately into the presence of Christ without loss of immaterial consciousness (Luke 23:43; Philippians 1:23; 2 Corinthians 5:8; Revelation 6:9-11), his soul and body separated until his body is resurrected and glorified (1 Corinthians 15:35-44, 50-54; 2 Corinthians 5:8; Philippians 3:21; 1 Thessalonians 4:13-17). When an unbeliever dies, his soul is kept under punishment until the final judgment (Luke 16:19-31). At the final judgment all unbelievers shall be resurrected, condemned, and cast into the Lake of Fire where they will be tormented under the just wrath of God forever (Daniel 12:2; Matthew 25:41-46; John 5:28-29; 2 Thessalonians 1:7-9; Revelation 20:11-15).</p>",
+                                            "title": "XVII. Death",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 79
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XVIII. The Coming of Christ",
+                                            "accordion_item_content": "<p>We believe that Jesus Christ will return to the earth personally and bodily, with great power and glory (Matthew 24:27-31; 25:31; Acts 1:11; 1 Thessalonians 3:13; 5:23; 2 Thessalonians 1:6-10; 2:8). The coming of Christ will be unexpected, and no one knows the day nor the hour of His coming (Matthew 24:36-42). Believers are to live in constant readiness for the coming of Christ in glory (Matthew 24:42-25:30).</p>",
+                                            "title": "XVIII. The Coming of Christ",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 80
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "XIX. The Eternal State",
+                                            "accordion_item_content": "<p>We believe that the present heavens and earth will be destroyed with intense heat and pass away (2 Peter 3:10). Following the destruction of the heavens and the earth, new heavens and a new earth will be created in their place (2 Peter 3:13). The new heavens and the new earth will be the eternal dwelling place of the people of God, where they will see God’s face and reign with Him forever and ever (Revelation 22:3-5).</p>",
+                                            "title": "XIX. The Eternal State",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 81
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "3. Leadership",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "leadership",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Leadership",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Shepherds who",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "serve.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Our pastors, elders and ministry leaders are committed to caring for the people of Desert Hills each week.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Group Title",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto 28px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Title",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Pastors & Elders",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "26px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Pastors & Elders",
+                    "layout_row_layout": "25% 25% 25% 25%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "36px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Dr. Robb Brunansky",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "594:full",
+                                    "image_alt": "Dr. Robb Brunansky",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Dr. Robb Brunansky",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Teaching Pastor",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Matt Yeary",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "591:full",
+                                    "image_alt": "Matt Yeary",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Matt Yeary",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Executive Pastor",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Jason Crothers",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "586:full",
+                                    "image_alt": "Jason Crothers",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Jason Crothers",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Community Life Pastor",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Paul Stefanski",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "593:full",
+                                    "image_alt": "Paul Stefanski",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Paul Stefanski",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Family Ministries Pastor",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Mike Zgoda",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "592:full",
+                                    "image_alt": "Mike Zgoda",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Mike Zgoda",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Elder Board Chairman",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Bob Reynolds",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "583:full",
+                                    "image_alt": "Bob Reynolds",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Bob Reynolds",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Elder",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Brian Inman",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "584:full",
+                                    "image_alt": "Brian Inman",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Brian Inman",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Elder",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Paul Theisen",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "597:full",
+                                    "image_alt": "Paul Theisen",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Paul Theisen",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Elder",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "50% 50%",
+                            null,
+                            "33.33% 33.33% 33.33%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Group Title",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(56px, 6vw, 90px) auto 28px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Title",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Ministry Leaders",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "26px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_padding": "0em 0em 0.7em 0em",
+                                    "text_border_width": "0px 0px 1px 0px",
+                                    "text_border_style": "solid",
+                                    "text_border_color": "global-color:dh-line",
+                                    "text_width": "100%",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Ministry Leaders",
+                    "layout_row_layout": "25% 25% 25% 25%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "36px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Joshua Stefanski",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "587:full",
+                                    "image_alt": "Joshua Stefanski",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Joshua Stefanski",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Worship Leader",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Sam Stefanski",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "595:full",
+                                    "image_alt": "Sam Stefanski",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Sam Stefanski",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Worship Leader",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Sarah Hubbard",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "596:full",
+                                    "image_alt": "Sarah Hubbard",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Sarah Hubbard",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Director of Children's Ministry",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Derek Wheeland",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "585:full",
+                                    "image_alt": "Derek Wheeland",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Derek Wheeland",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Student Ministry Director",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Toby Jennings",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "598:full",
+                                    "image_alt": "Toby Jennings",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Toby Jennings",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Bible Institute Director",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Keagan McLeese",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "588:full",
+                                    "image_alt": "Keagan McLeese",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Keagan McLeese",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Steadfast Director",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "50% 50%",
+                            null,
+                            "33.33% 33.33% 33.33%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "4. History",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "history",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Our History",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Faithful in",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "every season.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Past, present and near future: God's faithfulness to Desert Hills, in brief.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Timeline",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Rooted in the Valley",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "472:full",
+                                    "image_alt": "The Desert Hills choir",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "280px",
+                                    "image_object_fit": "cover",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Card Body",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_flex_align": "flex-start",
+                                    "layout_div_padding": "28px 30px 32px 30px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Past",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.04em",
+                                            "text_text_color": "global-color:dh-blue-dark",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-blue-light",
+                                            "text_padding": "0.45em 1em",
+                                            "text_border_radius": "999px",
+                                            "title": "Tag",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "50+ years",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "32px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "text_margin": "0em 0em 0.3em 0em",
+                                            "text_font_style": "italic",
+                                            "title": "Era",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Rooted in the Valley",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.15",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "For more than five decades Desert Hills has preached God's Word to the greater Phoenix area. Through every season, including 2020, the church never closed its doors.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16px",
+                                            "text_line_height": "1.6",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – A new home in Glendale",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "601:full",
+                                    "image_alt": "The congregation worshiping",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "280px",
+                                    "image_object_fit": "cover",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Card Body",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_flex_align": "flex-start",
+                                    "layout_div_padding": "28px 30px 32px 30px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Present",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.04em",
+                                            "text_text_color": "global-color:dh-blue-dark",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-blue-light",
+                                            "text_padding": "0.45em 1em",
+                                            "text_border_radius": "999px",
+                                            "title": "Tag",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Since 2022",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "32px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "text_margin": "0em 0em 0.3em 0em",
+                                            "text_font_style": "italic",
+                                            "title": "Era",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "A new home in Glendale",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.15",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "In the summer of 2022 we moved to our current campus. Today a growing, multi-generational church family gathers across two Sunday services to hear Scripture opened verse by verse.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16px",
+                                            "text_line_height": "1.6",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Making room for more",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "459:full",
+                                    "image_alt": "Aerial view of the campus",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "280px",
+                                    "image_object_fit": "cover",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Card Body",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_flex_align": "flex-start",
+                                    "layout_div_padding": "28px 30px 32px 30px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Near Future",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.04em",
+                                            "text_text_color": "global-color:dh-blue-dark",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-blue-light",
+                                            "text_padding": "0.45em 1em",
+                                            "text_border_radius": "999px",
+                                            "title": "Tag",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Oasis in the Desert",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "32px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "text_margin": "0em 0em 0.3em 0em",
+                                            "text_font_style": "italic",
+                                            "title": "Era",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Making room for more",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.15",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Our Strategic Master Plan prepares the campus for long-term growth and gospel impact, beginning with a central plaza and, in time, a new worship center.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16px",
+                                            "text_line_height": "1.6",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "See the vision",
+                                            "anchor_href": "/oasis-in-the-desert/",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-blue",
+                                            "anchor_primary_text_color_alt": "global-color:dh-blue-dark",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "transparent",
+                                            "anchor_padding": "0.2em 0em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(3px, 0px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-blue",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-blue-dark",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "anchor_margin": "1.3em 0em 0em 0em",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Quote",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(64px, 8vw, 110px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Quote",
+                            "_modules": [
+                                {
+                                    "_type": "quote",
+                                    "_bp_base": "4_4",
+                                    "quote_content": "“What grew the church wasn't what we changed.”",
+                                    "quote_cite_content": "Desert Hills pastoral staff",
+                                    "quote_text_font_family": "dhAccentSerif01",
+                                    "quote_text_font_style": "italic",
+                                    "quote_text_font_size": "clamp(30px, 3.8vw, 52px)",
+                                    "quote_text_line_height": "1.18",
+                                    "quote_text_text_align": "center",
+                                    "quote_text_text_color": "global-color:dh-ink",
+                                    "quote_marks_opening_graphic": false,
+                                    "quote_marks_closing_graphic": false,
+                                    "quote_cite_graphic": false,
+                                    "quote_cite_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "quote_cite_font_weight": "fw-bold",
+                                    "quote_cite_font_size": "13px",
+                                    "quote_cite_letter_spacing": "0.16em",
+                                    "quote_cite_text_align": "center",
+                                    "quote_cite_flex_justify": "center",
+                                    "quote_cite_text_color": "global-color:dh-blue",
+                                    "quote_cite_margin": "1.3em 0em 0em 0em",
+                                    "quote_max_width": "920px",
+                                    "quote_margin": "0px auto",
+                                    "title": "Scripture",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

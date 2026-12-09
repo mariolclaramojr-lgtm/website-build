@@ -1,0 +1,1799 @@
+{
+    "id": 654,
+    "tree": [
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Hero",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "calc(126px + clamp(64px, 9vw, 150px)) 0px clamp(56px, 7vw, 96px) 0px",
+            "section_bg_advanced": true,
+            "bg_lower_type": "image",
+            "bg_lower_image": "601:full",
+            "bg_lower_image_size": "cover",
+            "bg_lower_image_position": "center",
+            "bg_lower_image_repeat": "no-repeat",
+            "bg_upper_type": "color",
+            "bg_upper_color": "rgba(12, 15, 20, 0.8)",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Text",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Give",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(46px, 7.4vw, 104px) * 0.24)",
+                                    "layout_div_max_width": "1100px",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Giving that",
+                                            "text_tag": "h1",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(46px, 7.4vw, 104px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "reflects His grace.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(46px, 7.4vw, 104px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Your generosity fuels the preaching of God's Word, care for one another and the spread of the gospel from Glendale to the nations.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "text_max_width": "34em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Give Online",
+                                            "anchor_href": "#ways",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Why We Give",
+                                            "anchor_href": "#why",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Jump Links",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "12px 0px",
+            "section_border_width": "0px 0px 1px 0px",
+            "section_border_style": "solid",
+            "section_border_color": "global-color:dh-line",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Links",
+                    "layout_row_layout": "25% 75%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "6px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Label",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Give",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-navy",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Links",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Links",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "4px",
+                                    "layout_div_flex_justify": "flex-end",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Why We Give",
+                                            "anchor_href": "#why",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Ways to Give",
+                                            "anchor_href": "#ways",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Our Impact",
+                                            "anchor_href": "#impact",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_flex_justify": [
+                                            null,
+                                            null,
+                                            "flex-start",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "1. Why We Give",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "why",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Verse",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Verse",
+                            "layout_column_flex_align": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Why We Give",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_text_align": "center",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "quote",
+                                    "_bp_base": "4_4",
+                                    "quote_content": "“Each one must do just as he has purposed in his heart, not grudgingly or under compulsion, for God loves a cheerful giver.”",
+                                    "quote_cite_content": "2 Corinthians 9:7",
+                                    "quote_text_font_family": "dhAccentSerif01",
+                                    "quote_text_font_style": "italic",
+                                    "quote_text_font_size": "clamp(30px, 3.8vw, 52px)",
+                                    "quote_text_line_height": "1.18",
+                                    "quote_text_text_align": "center",
+                                    "quote_text_text_color": "global-color:dh-ink",
+                                    "quote_marks_opening_graphic": false,
+                                    "quote_marks_closing_graphic": false,
+                                    "quote_cite_graphic": false,
+                                    "quote_cite_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "quote_cite_font_weight": "fw-bold",
+                                    "quote_cite_font_size": "13px",
+                                    "quote_cite_letter_spacing": "0.16em",
+                                    "quote_cite_text_align": "center",
+                                    "quote_cite_flex_justify": "center",
+                                    "quote_cite_text_color": "global-color:dh-blue",
+                                    "quote_cite_margin": "1.3em 0em 0em 0em",
+                                    "quote_max_width": "920px",
+                                    "quote_margin": "0px auto",
+                                    "title": "Scripture",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Spacer",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(56px, 7vw, 96px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "x",
+                            "_modules": []
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – An act of worship",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "heart",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "An act of worship",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Giving is a response of gratitude to the One who gave everything for us: “though He was rich, yet for your sake He became poor” (2 Cor 8:9).",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Caring for the body",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "users",
+                                    "icon_color": "global-color:dh-clay",
+                                    "icon_bg_color": "global-color:dh-clay-soft",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Caring for the body",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Regular, faithful giving sustains our ministries, staff and the everyday care of God's people at Desert Hills.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Reaching the world",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "globe",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Reaching the world",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Every gift helps send the gospel further, through local outreach, missionaries we support and sermons heard around the globe.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "2. Ways to Give",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "ways",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Ways to Give",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Simple, secure &",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "flexible.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Give online in a minute, set up recurring giving, or give in person on Sunday.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Give Online Card",
+                    "layout_row_layout": "45% 55%",
+                    "layout_row_gap_column": "0px",
+                    "layout_row_gap_row": "0px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "layout_row_border_radius": "32px",
+                    "layout_row_overflow": "hidden",
+                    "layout_row_box_shadow_dimensions": "0em 3em 6em -3em",
+                    "layout_row_box_shadow_color": "rgba(11, 37, 64, 0.45)",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Side (photo)",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_padding": "clamp(36px, 4vw, 56px)",
+                            "layout_column_min_height": "480px",
+                            "layout_column_bg_advanced": true,
+                            "bg_lower_type": "image",
+                            "bg_lower_image": "576:full",
+                            "bg_lower_image_size": "cover",
+                            "bg_lower_image_position": "center",
+                            "bg_lower_image_repeat": "no-repeat",
+                            "bg_upper_type": "color",
+                            "bg_upper_color": "rgba(11, 37, 64, 0.72)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Give Online",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(32px, 3.4vw, 48px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Give in a",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(32px, 3.4vw, 48px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "minute.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(32px, 3.4vw, 48px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Checklist",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_margin": "1.8em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "One-time or recurring gifts",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16.5px",
+                                            "text_line_height": "1.5",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "check",
+                                            "text_graphic_icon_font_size": "12px",
+                                            "text_graphic_icon_color": "global-color:dh-white",
+                                            "text_graphic_icon_bg_color": "rgba(255, 255, 255, 0.15)",
+                                            "text_graphic_icon_width": "26px",
+                                            "text_graphic_icon_height": "26px",
+                                            "text_graphic_icon_border_radius": "999px",
+                                            "text_graphic_margin": "0em 0.85em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "flex-start",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Card or bank account (ACH)",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16.5px",
+                                            "text_line_height": "1.5",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "check",
+                                            "text_graphic_icon_font_size": "12px",
+                                            "text_graphic_icon_color": "global-color:dh-white",
+                                            "text_graphic_icon_bg_color": "rgba(255, 255, 255, 0.15)",
+                                            "text_graphic_icon_width": "26px",
+                                            "text_graphic_icon_height": "26px",
+                                            "text_graphic_icon_border_radius": "999px",
+                                            "text_graphic_margin": "0em 0.85em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "flex-start",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Secure giving through Church Center",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16.5px",
+                                            "text_line_height": "1.5",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "check",
+                                            "text_graphic_icon_font_size": "12px",
+                                            "text_graphic_icon_color": "global-color:dh-white",
+                                            "text_graphic_icon_bg_color": "rgba(255, 255, 255, 0.15)",
+                                            "text_graphic_icon_width": "26px",
+                                            "text_graphic_icon_height": "26px",
+                                            "text_graphic_icon_border_radius": "999px",
+                                            "text_graphic_margin": "0em 0.85em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "flex-start",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Give (Church Center)",
+                            "layout_column_padding": "clamp(32px, 4vw, 56px)",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Make a gift",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "28px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Choose a fund (General, Oasis in the Desert, Missions, Bible Institute or Benevolence) and how often, then finish securely on Church Center.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16.5px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Continue to Give",
+                                            "anchor_href": "https://deserthills.churchcenter.com/giving",
+                                            "anchor_blank": true,
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-white",
+                                            "anchor_bg_color": "global-color:dh-blue",
+                                            "anchor_bg_color_alt": "global-color:dh-blue-dark",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_width": "100%",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-white",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-white",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "anchor_flex_justify": "center",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Processed securely by Planning Center Giving.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "14px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_margin": "1em 0em 0em 0em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Spacer",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "20px auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "x",
+                            "_modules": []
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – In person",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "hand-holding-heart",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "In person",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Use the giving boxes at the Worship Center exits during any Sunday service.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – By mail",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "envelope",
+                                    "icon_color": "global-color:dh-clay",
+                                    "icon_bg_color": "global-color:dh-clay-soft",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "By mail",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Make checks payable to Desert Hills Bible Church<br>16635 N 51st Ave, Glendale, AZ 85306",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Stock & planned gifts",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "gift",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Stock & planned gifts",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "To give stock, IRA distributions or a legacy gift, contact the church office at 602-938-3950.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "3. Our Impact",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "impact",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Our Impact",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "What your gifts",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "make possible.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "By God's grace, faithful giving reaches far beyond our campus.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Stats",
+                    "layout_row_layout": "25% 25% 25% 25%",
+                    "layout_row_gap_column": "0px",
+                    "layout_row_gap_row": "0px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "layout_row_border_width": "1px 0px 1px 0px",
+                    "layout_row_border_style": "solid",
+                    "layout_row_border_color": "rgba(255, 255, 255, 0.14)",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Countries reached throug",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "80",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Countries reached through sermons online",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – International sermon pla",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px 0px 0px 1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "2,188",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "International sermon plays on SermonAudio",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Books & resources in our",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px 0px 0px 1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "2,900+",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Books & resources in our church library",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Years preaching God's Wo",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px 0px 0px 1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "50+",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Years preaching God's Word in the Valley",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            "50% 50%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Spacer",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(64px, 8vw, 110px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "x",
+                            "_modules": []
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Oasis",
+                    "layout_row_layout": "50% 50%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "466:full",
+                                    "image_alt": "Volunteers packing meals together",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "520px",
+                                    "image_object_fit": "cover",
+                                    "image_outer_border_radius": "28px",
+                                    "image_inner_border_radius": "28px",
+                                    "image_box_shadow_dimensions": "0em 2em 4em -2em",
+                                    "image_box_shadow_color": "rgba(11, 37, 64, 0.35)",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "300px",
+                                            null,
+                                            "400px",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Building for the Future",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(34px, 4vw, 56px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Oasis in the",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(34px, 4vw, 56px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "Desert.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(34px, 4vw, 56px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Beyond regular giving, our Oasis in the Desert campaign is preparing our campus for the next generation of ministry.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.2em 0em 0em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "See the Vision",
+                                            "anchor_href": "/oasis-in-the-desert/",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Become a Supporter",
+                                            "anchor_href": "/oasis-in-the-desert/#participate",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

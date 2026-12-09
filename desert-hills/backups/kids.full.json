@@ -1,0 +1,2340 @@
+{
+    "id": 636,
+    "tree": [
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Hero",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "calc(126px + clamp(64px, 9vw, 150px)) 0px clamp(56px, 7vw, 96px) 0px",
+            "section_bg_advanced": true,
+            "bg_lower_type": "image",
+            "bg_lower_image": "565:full",
+            "bg_lower_image_size": "cover",
+            "bg_lower_image_position": "center",
+            "bg_lower_image_repeat": "no-repeat",
+            "bg_upper_type": "color",
+            "bg_upper_color": "rgba(12, 15, 20, 0.8)",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Text",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Kids · Birth – 6th Grade",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(46px, 7.4vw, 104px) * 0.24)",
+                                    "layout_div_max_width": "1100px",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Growing up in",
+                                            "text_tag": "h1",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(46px, 7.4vw, 104px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "God's Word.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(46px, 7.4vw, 104px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Our children's ministry team equips parents to teach and disciple their children at home to love God, serve one another and reach the world.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "text_max_width": "34em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Plan Your Family's Visit",
+                                            "anchor_href": "/im-new/#coming",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Safety & FAQs",
+                                            "anchor_href": "#safety",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Jump Links",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "12px 0px",
+            "section_border_width": "0px 0px 1px 0px",
+            "section_border_style": "solid",
+            "section_border_color": "global-color:dh-line",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Links",
+                    "layout_row_layout": "25% 75%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "6px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Label",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Kids",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-navy",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Links",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Links",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "4px",
+                                    "layout_div_flex_justify": "flex-end",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Overview",
+                                            "anchor_href": "#overview",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Age Groups",
+                                            "anchor_href": "#ages",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Events",
+                                            "anchor_href": "#events",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Safety & FAQs",
+                                            "anchor_href": "#safety",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_flex_justify": [
+                                            null,
+                                            null,
+                                            "flex-start",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "1. Overview",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "overview",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "50% 50%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Overview",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(40px, 6vw, 80px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Children are a",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(40px, 6vw, 80px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "gift.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(40px, 6vw, 80px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Children are a gift from the Lord, and we want to be good stewards of every blessing He gives. Each week we serve families with children from birth through 6th grade during both Sunday services.<br><br>Our curriculum, <strong>Generations of Grace</strong>, takes kids through the entire Bible every three years, preparing them for junior and senior high. Parents are always welcome to keep children with them in the worship service as they learn to sit under the preaching of God's Word.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.7",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Chips",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "8px",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "1.6em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Sundays 8:30 & 10:30 AM",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-sand",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "clock",
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Generations of Grace",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-sand",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "book-open",
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "461:full",
+                                    "image_alt": "Children's ministry volunteers with a child",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "520px",
+                                    "image_object_fit": "cover",
+                                    "image_outer_border_radius": "28px",
+                                    "image_inner_border_radius": "28px",
+                                    "image_box_shadow_dimensions": "0em 2em 4em -2em",
+                                    "image_box_shadow_color": "rgba(11, 37, 64, 0.35)",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "300px",
+                                            null,
+                                            "400px",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "2. Age Groups",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "ages",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Age Groups",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "A class for",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "every age.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Low ratios, loving teachers and age-appropriate lessons from Scripture.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Ages",
+                    "layout_row_layout": "25% 25% 25% 25%",
+                    "layout_row_gap_column": "18px",
+                    "layout_row_gap_row": "18px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Nursery",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Top",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_padding": "28px 26px 22px 26px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Birth – 30 months",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12.5px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "#934A29",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-clay-soft",
+                                            "text_padding": "0.45em 0.9em",
+                                            "text_border_radius": "999px",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Nursery",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Rooms equipped for little ones, with short lessons that journey through the days of creation using our God of Wonders curriculum.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "15.5px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Ratio",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_justify": "space-between",
+                                    "layout_div_flex_align": "center",
+                                    "layout_div_width": "100%",
+                                    "layout_div_padding": "16px 26px",
+                                    "layout_div_border_width": "1px 0px 0px 0px",
+                                    "layout_div_border_style": "solid",
+                                    "layout_div_border_color": "global-color:dh-line",
+                                    "layout_div_margin": "auto 0px 0px 0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Ratio",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "1:2 – 1:3",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "15px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Toddlers",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Top",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_padding": "28px 26px 22px 26px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Toddlers",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12.5px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "#934A29",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-clay-soft",
+                                            "text_padding": "0.45em 0.9em",
+                                            "text_border_radius": "999px",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Toddlers",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "A structured, playful environment with a simplified Generations of Grace curriculum that cycles through the Bible in three years.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "15.5px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Ratio",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_justify": "space-between",
+                                    "layout_div_flex_align": "center",
+                                    "layout_div_width": "100%",
+                                    "layout_div_padding": "16px 26px",
+                                    "layout_div_border_width": "1px 0px 0px 0px",
+                                    "layout_div_border_style": "solid",
+                                    "layout_div_border_color": "global-color:dh-line",
+                                    "layout_div_margin": "auto 0px 0px 0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Ratio",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "1:5",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "15px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Preschool",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Top",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_padding": "28px 26px 22px 26px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Preschool",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12.5px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "#934A29",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-clay-soft",
+                                            "text_padding": "0.45em 0.9em",
+                                            "text_border_radius": "999px",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Preschool",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Passionate teachers lead young learners through the big story of the Bible, building a foundation for a lifetime of faith.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "15.5px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Ratio",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_justify": "space-between",
+                                    "layout_div_flex_align": "center",
+                                    "layout_div_width": "100%",
+                                    "layout_div_padding": "16px 26px",
+                                    "layout_div_border_width": "1px 0px 0px 0px",
+                                    "layout_div_border_style": "solid",
+                                    "layout_div_border_color": "global-color:dh-line",
+                                    "layout_div_margin": "auto 0px 0px 0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Ratio",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "1:7",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "15px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Elementary",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Top",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_padding": "28px 26px 22px 26px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "K – 6th Grade",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12.5px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "#934A29",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-clay-soft",
+                                            "text_padding": "0.45em 0.9em",
+                                            "text_border_radius": "999px",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Elementary",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Kids dig into God's Word with the full Generations of Grace curriculum, preparing them for student ministry.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "15.5px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Ratio",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_justify": "space-between",
+                                    "layout_div_flex_align": "center",
+                                    "layout_div_width": "100%",
+                                    "layout_div_padding": "16px 26px",
+                                    "layout_div_border_width": "1px 0px 0px 0px",
+                                    "layout_div_border_style": "solid",
+                                    "layout_div_border_color": "global-color:dh-line",
+                                    "layout_div_margin": "auto 0px 0px 0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Ratio",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "1:7 – 1:10",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "15px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "50% 50%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "3. Kids Events (AWANA, VBS + MEC list)",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "events",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Kids' Events",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "More ways",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "to grow.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-end",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "button",
+                                    "_bp_base": "4_4",
+                                    "anchor_text_primary_content": "Full Calendar",
+                                    "anchor_href": "/events/",
+                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "anchor_primary_font_weight": "fw-bold",
+                                    "anchor_primary_font_size": "15px",
+                                    "anchor_primary_letter_spacing": "-0.005em",
+                                    "anchor_primary_text_color": "global-color:dh-navy",
+                                    "anchor_primary_text_color_alt": "global-color:dh-blue",
+                                    "anchor_bg_color": "transparent",
+                                    "anchor_bg_color_alt": "global-color:dh-sand",
+                                    "anchor_padding": "1.1em 1.85em",
+                                    "anchor_border_radius": "999px",
+                                    "anchor_text_margin": "0px",
+                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                    "anchor_box_shadow_color": "transparent",
+                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                    "effects_alt": true,
+                                    "effects_type_alt": "transform",
+                                    "effects_transform_alt": "translate(0px, -3px)",
+                                    "effects_duration": "400ms",
+                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                    "anchor_border_width": "1.5px",
+                                    "anchor_border_style": "solid",
+                                    "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                    "anchor_border_color_alt": "global-color:dh-navy",
+                                    "anchor_graphic": true,
+                                    "anchor_graphic_icon": "arrow-right",
+                                    "anchor_graphic_icon_alt": "arrow-right",
+                                    "anchor_graphic_icon_font_size": "0.95em",
+                                    "anchor_graphic_icon_color": "global-color:dh-navy",
+                                    "anchor_graphic_icon_color_alt": "global-color:dh-blue",
+                                    "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                    "anchor_flex_direction": "row-reverse",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "50% 50%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – AWANA Clubs",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "570:full",
+                                    "image_alt": "Children singing together",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "280px",
+                                    "image_object_fit": "cover",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Card Body",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_flex_align": "flex-start",
+                                    "layout_div_padding": "28px 30px 32px 30px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Weekly · September – May",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.04em",
+                                            "text_text_color": "global-color:dh-blue-dark",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-blue-light",
+                                            "text_padding": "0.45em 1em",
+                                            "text_border_radius": "999px",
+                                            "title": "Tag",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "AWANA Clubs",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.15",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Every Wednesday at 6:30 PM, kids from age 3 through 6th grade play games, learn the meaning of God's Word and hide it in their hearts through Bible memory. Clubs run 90 minutes.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16px",
+                                            "text_line_height": "1.6",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Meta",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "8px 18px",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "1em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Wednesdays 6:30 PM",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-muted",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "clock",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.45em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Age 3 – 6th grade",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-muted",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "users",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.45em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Buttons",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "14px",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "1.4em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "button",
+                                                    "_bp_base": "4_4",
+                                                    "anchor_text_primary_content": "Register Your Child",
+                                                    "anchor_href": "https://deserthills.churchcenter.com/registrations/events/3645338",
+                                                    "anchor_blank": true,
+                                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "anchor_primary_font_weight": "fw-bold",
+                                                    "anchor_primary_font_size": "15px",
+                                                    "anchor_primary_letter_spacing": "-0.005em",
+                                                    "anchor_primary_text_color": "global-color:dh-white",
+                                                    "anchor_primary_text_color_alt": "global-color:dh-white",
+                                                    "anchor_bg_color": "global-color:dh-blue",
+                                                    "anchor_bg_color_alt": "global-color:dh-blue-dark",
+                                                    "anchor_padding": "1.1em 1.85em",
+                                                    "anchor_border_radius": "999px",
+                                                    "anchor_text_margin": "0px",
+                                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                                    "anchor_box_shadow_color": "transparent",
+                                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                                    "effects_alt": true,
+                                                    "effects_type_alt": "transform",
+                                                    "effects_transform_alt": "translate(0px, -3px)",
+                                                    "effects_duration": "400ms",
+                                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                                    "anchor_graphic": true,
+                                                    "anchor_graphic_icon": "arrow-right",
+                                                    "anchor_graphic_icon_alt": "arrow-right",
+                                                    "anchor_graphic_icon_font_size": "0.95em",
+                                                    "anchor_graphic_icon_color": "global-color:dh-white",
+                                                    "anchor_graphic_icon_color_alt": "global-color:dh-white",
+                                                    "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                                    "anchor_flex_direction": "row-reverse",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "button",
+                                                    "_bp_base": "4_4",
+                                                    "anchor_text_primary_content": "Volunteer",
+                                                    "anchor_href": "https://deserthills.churchcenter.com/registrations/events/3645293",
+                                                    "anchor_blank": true,
+                                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "anchor_primary_font_weight": "fw-bold",
+                                                    "anchor_primary_font_size": "15px",
+                                                    "anchor_primary_letter_spacing": "-0.005em",
+                                                    "anchor_primary_text_color": "global-color:dh-navy",
+                                                    "anchor_primary_text_color_alt": "global-color:dh-blue",
+                                                    "anchor_bg_color": "transparent",
+                                                    "anchor_bg_color_alt": "global-color:dh-sand",
+                                                    "anchor_padding": "1.1em 1.85em",
+                                                    "anchor_border_radius": "999px",
+                                                    "anchor_text_margin": "0px",
+                                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                                    "anchor_box_shadow_color": "transparent",
+                                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                                    "effects_alt": true,
+                                                    "effects_type_alt": "transform",
+                                                    "effects_transform_alt": "translate(0px, -3px)",
+                                                    "effects_duration": "400ms",
+                                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                                    "anchor_border_width": "1.5px",
+                                                    "anchor_border_style": "solid",
+                                                    "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                                    "anchor_border_color_alt": "global-color:dh-navy",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Vacation Bible School",
+                            "layout_column_padding": "0px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "565:full",
+                                    "image_alt": "Kids playing a parachute game",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "280px",
+                                    "image_object_fit": "cover",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Card Body",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_flex_align": "flex-start",
+                                    "layout_div_padding": "28px 30px 32px 30px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Summer · June 2027",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "12px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.04em",
+                                            "text_text_color": "global-color:dh-blue-dark",
+                                            "text_margin": "0em 0em 1.1em 0em",
+                                            "text_bg_color": "global-color:dh-blue-light",
+                                            "text_padding": "0.45em 1em",
+                                            "text_border_radius": "999px",
+                                            "title": "Tag",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Vacation Bible School",
+                                            "text_tag": "h3",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "24px",
+                                            "text_line_height": "1.15",
+                                            "text_letter_spacing": "-0.03em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_margin": "0em 0em 0.4em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "A week of Bible teaching, music, games and friendship each summer, and one of the best ways for kids to invite their friends to church. Registration opens in the spring.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "16px",
+                                            "text_line_height": "1.6",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Meta",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "8px 18px",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "1em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Coming June '27",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "14px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "0em",
+                                                    "text_text_color": "global-color:dh-muted",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "sun",
+                                                    "text_graphic_icon_font_size": "13px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_margin": "0em 0.45em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "center",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Buttons",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "14px",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "1.4em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "button",
+                                                    "_bp_base": "4_4",
+                                                    "anchor_text_primary_content": "Get Notified",
+                                                    "anchor_href": "#contact",
+                                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "anchor_primary_font_weight": "fw-bold",
+                                                    "anchor_primary_font_size": "15px",
+                                                    "anchor_primary_letter_spacing": "-0.005em",
+                                                    "anchor_primary_text_color": "global-color:dh-navy",
+                                                    "anchor_primary_text_color_alt": "global-color:dh-blue",
+                                                    "anchor_bg_color": "transparent",
+                                                    "anchor_bg_color_alt": "global-color:dh-sand",
+                                                    "anchor_padding": "1.1em 1.85em",
+                                                    "anchor_border_radius": "999px",
+                                                    "anchor_text_margin": "0px",
+                                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                                    "anchor_box_shadow_color": "transparent",
+                                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                                    "effects_alt": true,
+                                                    "effects_type_alt": "transform",
+                                                    "effects_transform_alt": "translate(0px, -3px)",
+                                                    "effects_duration": "400ms",
+                                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                                    "anchor_border_width": "1.5px",
+                                                    "anchor_border_style": "solid",
+                                                    "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                                    "anchor_border_color_alt": "global-color:dh-navy",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            "100%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Upcoming (MEC)",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(48px, 6vw, 80px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "List",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Coming up for kids",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Upcoming Kids Events (MEC shortcode)",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_width": "100%",
+                                    "class": "dh-mec-list",
+                                    "_modules": [
+                                        {
+                                            "_type": "raw-content",
+                                            "_bp_base": "4_4",
+                                            "raw_content": "[MEC id=\"616\"]",
+                                            "title": "MEC shortcode 616",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "4. Safety & FAQs",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "safety",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "FAQ",
+                    "layout_row_layout": "40% 60%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Side (sticky)",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_position": "sticky",
+                                    "layout_div_top": "120px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Safety & FAQs",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "13px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.16em",
+                                            "text_text_color": "global-color:dh-blue",
+                                            "text_margin": "0em 0em 1.25em 0em",
+                                            "text_text_transform": "uppercase",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent Heading",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_flex_align": "baseline",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_gap": "0px calc(clamp(40px, 4.4vw, 64px) * 0.24)",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Heading",
+                                                    "text_content": "Safe, loving",
+                                                    "text_tag": "h2",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.04em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Accent",
+                                                    "text_content": "& secure.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "dhAccentSerif01",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_style": "italic",
+                                                    "text_font_size": "calc(clamp(40px, 4.4vw, 64px) * 1.08)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-clay",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Your child's safety matters to us as much as it does to you.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "19px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_margin": "1.3em 0em 0em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Checklist",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "column",
+                                            "layout_div_flex_gap": "14px",
+                                            "layout_div_margin": "1.8em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Screened volunteers.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "16.5px",
+                                                    "text_line_height": "1.5",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "12px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_icon_bg_color": "global-color:dh-blue-light",
+                                                    "text_graphic_icon_width": "26px",
+                                                    "text_graphic_icon_height": "26px",
+                                                    "text_graphic_icon_border_radius": "999px",
+                                                    "text_graphic_margin": "0em 0.85em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "flex-start",
+                                                    "text_subheadline": true,
+                                                    "text_subheadline_content": "Every children's worker is screened and background checked.",
+                                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_subheadline_font_weight": "fw-normal",
+                                                    "text_subheadline_font_size": "14px",
+                                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                                    "text_subheadline_spacing": "0.25em",
+                                                    "text_subheadline_line_height": "1.5",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Secure check-in.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "16.5px",
+                                                    "text_line_height": "1.5",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "12px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_icon_bg_color": "global-color:dh-blue-light",
+                                                    "text_graphic_icon_width": "26px",
+                                                    "text_graphic_icon_height": "26px",
+                                                    "text_graphic_icon_border_radius": "999px",
+                                                    "text_graphic_margin": "0em 0.85em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "flex-start",
+                                                    "text_subheadline": true,
+                                                    "text_subheadline_content": "Kids are checked in and out with matching parent tags.",
+                                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_subheadline_font_weight": "fw-normal",
+                                                    "text_subheadline_font_size": "14px",
+                                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                                    "text_subheadline_spacing": "0.25em",
+                                                    "text_subheadline_line_height": "1.5",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Low ratios.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "16.5px",
+                                                    "text_line_height": "1.5",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_graphic": true,
+                                                    "text_graphic_icon": "check",
+                                                    "text_graphic_icon_font_size": "12px",
+                                                    "text_graphic_icon_color": "global-color:dh-blue",
+                                                    "text_graphic_icon_bg_color": "global-color:dh-blue-light",
+                                                    "text_graphic_icon_width": "26px",
+                                                    "text_graphic_icon_height": "26px",
+                                                    "text_graphic_icon_border_radius": "999px",
+                                                    "text_graphic_margin": "0em 0.85em 0em 0em",
+                                                    "text_flex_direction": "row",
+                                                    "text_flex_align": "flex-start",
+                                                    "text_subheadline": true,
+                                                    "text_subheadline_content": "From 1:2 in the nursery to 1:10 in upper elementary.",
+                                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_subheadline_font_weight": "fw-normal",
+                                                    "text_subheadline_font_size": "14px",
+                                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                                    "text_subheadline_spacing": "0.25em",
+                                                    "text_subheadline_line_height": "1.5",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_position": [
+                                            "relative",
+                                            "relative",
+                                            "relative",
+                                            null,
+                                            null
+                                        ],
+                                        "layout_div_top": [
+                                            "auto",
+                                            "auto",
+                                            "auto",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "accordion",
+                                    "_bp_base": "4_4",
+                                    "title": "FAQ Accordion",
+                                    "accordion_grouped": true,
+                                    "accordion_item_spacing": "0px",
+                                    "accordion_item_bg_color": "transparent",
+                                    "accordion_item_border_radius": "0px",
+                                    "accordion_item_box_shadow_dimensions": "!0em 0em 0em 0em",
+                                    "accordion_item_border_width": "0px 0px 1px 0px",
+                                    "accordion_item_border_style": "solid",
+                                    "accordion_item_border_color": "global-color:dh-line",
+                                    "accordion_border_width": "1px 0px 0px 0px",
+                                    "accordion_border_style": "solid",
+                                    "accordion_border_color": "global-color:dh-line",
+                                    "accordion_header_bg_color": "transparent",
+                                    "accordion_header_bg_color_alt": "transparent",
+                                    "accordion_header_padding": "24px 0px",
+                                    "accordion_header_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "accordion_header_font_weight": "fw-bold",
+                                    "accordion_header_font_size": "19px",
+                                    "accordion_header_letter_spacing": "-0.015em",
+                                    "accordion_header_text_color": "global-color:dh-ink",
+                                    "accordion_header_text_color_alt": "global-color:dh-blue",
+                                    "accordion_header_indicator_type": "icon",
+                                    "accordion_header_indicator_icon": "plus",
+                                    "accordion_header_indicator_rotation_end": "45deg",
+                                    "accordion_header_content_reverse": true,
+                                    "accordion_header_content_spacing": "24px",
+                                    "accordion_header_indicator_font_size": "15px",
+                                    "accordion_header_indicator_width": "40px",
+                                    "accordion_header_indicator_height": "40px",
+                                    "accordion_header_indicator_color": "global-color:dh-ink",
+                                    "accordion_header_indicator_color_alt": "global-color:dh-blue",
+                                    "accordion_content_padding": "0px 56px 26px 0px",
+                                    "accordion_content_border_width": "0px",
+                                    "accordion_content_font_family": "H8ac4P2nc985hfvLdT",
+                                    "accordion_content_font_size": "16.5px",
+                                    "accordion_content_line_height": "1.75",
+                                    "accordion_content_text_color": "global-color:dh-muted",
+                                    "_modules": [
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Where do I check in my kids?",
+                                            "accordion_item_content": "<p>Head to the Children's Ministry building on campus (see the campus map on our <a href=\"/im-new/#campus\">I'm New</a> page). A volunteer will help you register and print tags on your first visit.</p>",
+                                            "accordion_item_starts_open": true,
+                                            "title": "Where do I check in my kids?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 129
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Can my child stay with me in the service?",
+                                            "accordion_item_content": "<p>Absolutely. Parents are welcome and encouraged to keep their children with them during worship as they learn to sit quietly under the preaching. The Worship Center also has a nursing mothers' room.</p>",
+                                            "title": "Can my child stay with me in the service?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 130
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "What will my child learn?",
+                                            "accordion_item_content": "<p>Classes follow Generations of Grace, which takes kids through the whole Bible every three years. Our nursery uses God of Wonders, a gentle introduction to the days of creation.</p>",
+                                            "title": "What will my child learn?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 131
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "What happens if my child needs me?",
+                                            "accordion_item_content": "<p>If your child needs you during the service, a volunteer will contact you right away using the information from check-in.</p>",
+                                            "title": "What happens if my child needs me?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 132
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "How can I serve in Kids Ministry?",
+                                            "accordion_item_content": "<p>We'd love your help. All volunteers complete a background check and training. <a href=\"/next-steps/#serve\">See ways to serve</a>.</p>",
+                                            "title": "How can I serve in Kids Ministry?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 133
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Group Title",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(56px, 6vw, 90px) auto 28px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Title",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Kids Ministry Leaders",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "26px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_padding": "0em 0em 0.7em 0em",
+                                    "text_border_width": "0px 0px 1px 0px",
+                                    "text_border_style": "solid",
+                                    "text_border_color": "global-color:dh-line",
+                                    "text_width": "100%",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Leaders",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "36px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Paul Stefanski",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "593:full",
+                                    "image_alt": "Paul Stefanski",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Paul Stefanski",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Children's Ministry Elder",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Sarah Hubbard",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "596:full",
+                                    "image_alt": "Sarah Hubbard",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Sarah Hubbard",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Director of Children's Ministry",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Kelli DiPietro",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "589:full",
+                                    "image_alt": "Kelli DiPietro",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Kelli DiPietro",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Children's Ministry Assistant",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "50% 50%",
+                            null,
+                            "33.33% 33.33% 33.33%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

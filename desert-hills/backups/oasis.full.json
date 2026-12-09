@@ -1,0 +1,2964 @@
+{
+    "id": 658,
+    "tree": [
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Hero",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "calc(126px + clamp(64px, 9vw, 150px)) 0px clamp(56px, 7vw, 96px) 0px",
+            "section_bg_advanced": true,
+            "bg_lower_type": "image",
+            "bg_lower_image": "459:full",
+            "bg_lower_image_size": "cover",
+            "bg_lower_image_position": "center",
+            "bg_lower_image_repeat": "no-repeat",
+            "bg_upper_type": "color",
+            "bg_upper_color": "rgba(12, 15, 20, 0.8)",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Text",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Strategic Master Plan",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(46px, 7.4vw, 104px) * 0.24)",
+                                    "layout_div_max_width": "1100px",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Establishing an",
+                                            "text_tag": "h1",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(46px, 7.4vw, 104px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "Oasis in the Desert.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(46px, 7.4vw, 104px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "We are stepping forward in faith to begin the next stage of our Strategic Master Plan, laying the groundwork for long-term growth and gospel impact at Desert Hills Bible Church.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "text_max_width": "34em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Become a Supporter",
+                                            "anchor_href": "#participate",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "The Vision",
+                                            "anchor_href": "#vision",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Jump Links",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "12px 0px",
+            "section_border_width": "0px 0px 1px 0px",
+            "section_border_style": "solid",
+            "section_border_color": "global-color:dh-line",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Links",
+                    "layout_row_layout": "25% 75%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "6px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Label",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Oasis in the Desert",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-navy",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Links",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Links",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "4px",
+                                    "layout_div_flex_justify": "flex-end",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "The Vision",
+                                            "anchor_href": "#vision",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Phase One",
+                                            "anchor_href": "#phase-one",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Phase Two",
+                                            "anchor_href": "#phase-two",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "How to Participate",
+                                            "anchor_href": "#participate",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "FAQs",
+                                            "anchor_href": "#faq",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_flex_justify": [
+                                            null,
+                                            null,
+                                            "flex-start",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "1. Vision & Pastor Notes",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "vision",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "50% 50%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "The Vision",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(40px, 6vw, 80px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "God's faithfulness,",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(40px, 6vw, 80px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "our future.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(40px, 6vw, 80px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "The Lord has been abundantly faithful to Desert Hills. After more than 50 years at our previous location, we moved to our current campus in the summer of 2022, knowing our new home would need thoughtful development to serve a growing church family.<br><br>In 2023 we partnered with DeBartolo Architects on a long-range Strategic Master Plan: five phases of growth, unveiled to the congregation in Fall 2023.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.7",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "571:full",
+                                    "image_alt": "Oasis in the Desert logo",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "420px",
+                                    "image_object_fit": "contain",
+                                    "image_bg_color": "#2b8a9c",
+                                    "image_outer_border_radius": "28px",
+                                    "image_inner_border_radius": "28px",
+                                    "image_padding": "40px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "260px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Principles",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_bg_color": "global-color:dh-navy",
+                    "layout_row_padding": "clamp(30px, 4vw, 52px) clamp(30px, 4vw, 52px) 24px clamp(30px, 4vw, 52px)",
+                    "layout_row_border_radius": "30px 30px 0px 0px",
+                    "layout_row_margin": "clamp(56px, 7vw, 90px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Title",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Five guiding principles for every phase",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Principles Grid",
+                    "layout_row_layout": "20% 20% 20% 20% 20%",
+                    "layout_row_gap_column": "12px",
+                    "layout_row_gap_row": "12px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "layout_row_bg_color": "global-color:dh-navy",
+                    "layout_row_padding": "0px clamp(30px, 4vw, 52px) clamp(30px, 4vw, 52px) clamp(30px, 4vw, 52px)",
+                    "layout_row_border_radius": "0px 0px 30px 30px",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Principle 1",
+                            "layout_column_padding": "22px",
+                            "layout_column_border_radius": "18px",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "1",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "22px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-peach",
+                                    "text_margin": "0em 0em 0.6em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Create an inviting place where people want to be",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15.5px",
+                                    "text_line_height": "1.5",
+                                    "text_text_color": "rgba(255, 255, 255, 0.85)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Principle 2",
+                            "layout_column_padding": "22px",
+                            "layout_column_border_radius": "18px",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "2",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "22px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-peach",
+                                    "text_margin": "0em 0em 0.6em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Foster a place of education and training",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15.5px",
+                                    "text_line_height": "1.5",
+                                    "text_text_color": "rgba(255, 255, 255, 0.85)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Principle 3",
+                            "layout_column_padding": "22px",
+                            "layout_column_border_radius": "18px",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "3",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "22px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-peach",
+                                    "text_margin": "0em 0em 0.6em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Create an integrated campus that feels like a whole",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15.5px",
+                                    "text_line_height": "1.5",
+                                    "text_text_color": "rgba(255, 255, 255, 0.85)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Principle 4",
+                            "layout_column_padding": "22px",
+                            "layout_column_border_radius": "18px",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "4",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "22px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-peach",
+                                    "text_margin": "0em 0em 0.6em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Create a campus of excellence",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15.5px",
+                                    "text_line_height": "1.5",
+                                    "text_text_color": "rgba(255, 255, 255, 0.85)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Principle 5",
+                            "layout_column_padding": "22px",
+                            "layout_column_border_radius": "18px",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "5",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "22px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-peach",
+                                    "text_margin": "0em 0em 0.6em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Grow in logical phases while the church operates",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15.5px",
+                                    "text_line_height": "1.5",
+                                    "text_text_color": "rgba(255, 255, 255, 0.85)",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "33.33% 33.33% 33.33%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Letter",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "clamp(56px, 7vw, 90px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Letter",
+                            "layout_column_padding": "clamp(32px, 5vw, 64px)",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_radius": "30px",
+                            "layout_column_box_shadow_dimensions": "0em 2em 4em -2em",
+                            "layout_column_box_shadow_color": "rgba(11, 37, 64, 0.2)",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A Note from Pastor Robb",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Dear church family,<br><br>When the world felt chaotic, the Lord made Desert Hills an oasis: a place to hear His Word, worship Him together and be cared for as family. What grew our church wasn't what we changed. It was God's faithfulness as we kept doing what He has called us to do.<br><br>Oasis in the Desert is about making room for more people to experience that same refuge in Christ. I'm asking you to pray with us, to consider how the Lord might lead you to give, and to dream with us about the generations who will hear the gospel on this campus.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "clamp(17px, 1.5vw, 20px)",
+                                    "text_line_height": "1.75",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_max_width": "760px",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Signature",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "18px",
+                                    "layout_div_flex_align": "center",
+                                    "layout_div_margin": "2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "image",
+                                            "_bp_base": "4_4",
+                                            "image_src": "594:full",
+                                            "image_alt": "Pastor Robb Brunansky",
+                                            "image_display": "block",
+                                            "image_styled_width": "64px",
+                                            "image_styled_height": "64px",
+                                            "image_object_fit": "cover",
+                                            "image_outer_border_radius": "999px",
+                                            "image_inner_border_radius": "999px",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Robb Brunansky",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "34px",
+                                            "text_line_height": "1",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-navy",
+                                            "text_font_style": "italic",
+                                            "text_subheadline": true,
+                                            "text_subheadline_content": "Teaching Pastor, Desert Hills Bible Church",
+                                            "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_subheadline_font_weight": "fw-normal",
+                                            "text_subheadline_font_size": "14px",
+                                            "text_subheadline_text_color": "global-color:dh-muted",
+                                            "text_subheadline_spacing": "0.3em",
+                                            "text_flex_align": "flex-start",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "2. Phase One",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "phase-one",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Phase One",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Preparing the",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "canvas.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Renovating and preparing the parking lot for future construction, and creating a vibrant central plaza at the heart of our campus.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Progress",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto 20px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Progress",
+                            "layout_column_padding": "30px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Top",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "8px",
+                                    "layout_div_flex_justify": "space-between",
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "$318,185",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(30px, 3vw, 40px)",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "raised of $2,000,000 · Current phase: 1.2",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "15px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Bar",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_width": "100%",
+                                    "layout_div_height": "14px",
+                                    "layout_div_border_radius": "999px",
+                                    "layout_div_bg_color": "global-color:dh-sand",
+                                    "layout_div_margin": "18px 0px 14px 0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Fill",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "column",
+                                            "layout_div_width": "15.9%",
+                                            "layout_div_height": "14px",
+                                            "layout_div_border_radius": "999px",
+                                            "layout_div_bg_color": "global-color:dh-blue",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "15.9% funded. We will move forward with each phase only as funding is secured, remaining debt-free.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "14px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Phase Item 01",
+                    "layout_row_layout": "10% 62% 28%",
+                    "layout_row_gap_column": "24px",
+                    "layout_row_gap_row": "14px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "layout_row_padding": "30px",
+                    "layout_row_bg_color": "global-color:dh-white",
+                    "layout_row_border_radius": "22px",
+                    "layout_row_border_width": "1px",
+                    "layout_row_border_style": "solid",
+                    "layout_row_border_color": "global-color:dh-line",
+                    "layout_row_margin": "0px auto 14px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Num",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "01",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(30px, 3vw, 44px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.04em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Body",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Master Site Plan Pre-Approval",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Formal pre-approval from the City of Phoenix so that grading, utilities, infrastructure and the full site plan are properly reviewed before construction.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Meta",
+                            "layout_column_flex_gap": "14px",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Fall 2026",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_subheadline": true,
+                                    "text_subheadline_content": "Target",
+                                    "text_subheadline_tag": "span",
+                                    "text_subheadline_reverse": true,
+                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_subheadline_font_weight": "fw-normal",
+                                    "text_subheadline_font_size": "12px",
+                                    "text_subheadline_letter_spacing": "0.1em",
+                                    "text_subheadline_text_transform": "uppercase",
+                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                    "text_subheadline_spacing": "0.3em",
+                                    "text_flex_align": "flex-start",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "$75K – $100K",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_subheadline": true,
+                                    "text_subheadline_content": "Approx. cost",
+                                    "text_subheadline_tag": "span",
+                                    "text_subheadline_reverse": true,
+                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_subheadline_font_weight": "fw-normal",
+                                    "text_subheadline_font_size": "12px",
+                                    "text_subheadline_letter_spacing": "0.1em",
+                                    "text_subheadline_text_transform": "uppercase",
+                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                    "text_subheadline_spacing": "0.3em",
+                                    "text_flex_align": "flex-start",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            "100%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Phase Item 02",
+                    "layout_row_layout": "10% 62% 28%",
+                    "layout_row_gap_column": "24px",
+                    "layout_row_gap_row": "14px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "layout_row_padding": "30px",
+                    "layout_row_bg_color": "global-color:dh-white",
+                    "layout_row_border_radius": "22px",
+                    "layout_row_border_width": "1px",
+                    "layout_row_border_style": "solid",
+                    "layout_row_border_color": "global-color:dh-line",
+                    "layout_row_margin": "0px auto 14px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Num",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "02",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(30px, 3vw, 44px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.04em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Body",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Parking Lot Renovation & Site Development",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Restore, upgrade and reconfigure the east parking lot, identify future building locations and install key infrastructure for later phases.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Meta",
+                            "layout_column_flex_gap": "14px",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Fall 2026",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_subheadline": true,
+                                    "text_subheadline_content": "Target",
+                                    "text_subheadline_tag": "span",
+                                    "text_subheadline_reverse": true,
+                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_subheadline_font_weight": "fw-normal",
+                                    "text_subheadline_font_size": "12px",
+                                    "text_subheadline_letter_spacing": "0.1em",
+                                    "text_subheadline_text_transform": "uppercase",
+                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                    "text_subheadline_spacing": "0.3em",
+                                    "text_flex_align": "flex-start",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "$1.5M – $2M",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_subheadline": true,
+                                    "text_subheadline_content": "Approx. cost",
+                                    "text_subheadline_tag": "span",
+                                    "text_subheadline_reverse": true,
+                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_subheadline_font_weight": "fw-normal",
+                                    "text_subheadline_font_size": "12px",
+                                    "text_subheadline_letter_spacing": "0.1em",
+                                    "text_subheadline_text_transform": "uppercase",
+                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                    "text_subheadline_spacing": "0.3em",
+                                    "text_flex_align": "flex-start",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            "100%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Phase Item 03",
+                    "layout_row_layout": "10% 62% 28%",
+                    "layout_row_gap_column": "24px",
+                    "layout_row_gap_row": "14px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "layout_row_padding": "30px",
+                    "layout_row_bg_color": "global-color:dh-white",
+                    "layout_row_border_radius": "22px",
+                    "layout_row_border_width": "1px",
+                    "layout_row_border_style": "solid",
+                    "layout_row_border_color": "global-color:dh-line",
+                    "layout_row_margin": "0px auto 14px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Num",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "03",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(30px, 3vw, 44px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.04em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Body",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Campus Plaza: Building the Heart",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A central plaza with trees, shaded seating and gathering spaces: the hub around which future buildings will be built.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Meta",
+                            "layout_column_flex_gap": "14px",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Spring 2027",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_subheadline": true,
+                                    "text_subheadline_content": "Target",
+                                    "text_subheadline_tag": "span",
+                                    "text_subheadline_reverse": true,
+                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_subheadline_font_weight": "fw-normal",
+                                    "text_subheadline_font_size": "12px",
+                                    "text_subheadline_letter_spacing": "0.1em",
+                                    "text_subheadline_text_transform": "uppercase",
+                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                    "text_subheadline_spacing": "0.3em",
+                                    "text_flex_align": "flex-start",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "$1M – $1.2M",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_subheadline": true,
+                                    "text_subheadline_content": "Approx. cost",
+                                    "text_subheadline_tag": "span",
+                                    "text_subheadline_reverse": true,
+                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_subheadline_font_weight": "fw-normal",
+                                    "text_subheadline_font_size": "12px",
+                                    "text_subheadline_letter_spacing": "0.1em",
+                                    "text_subheadline_text_transform": "uppercase",
+                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                    "text_subheadline_spacing": "0.3em",
+                                    "text_flex_align": "flex-start",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            "100%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "3. Phase Two",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "phase-two",
+            "section_bg_advanced": true,
+            "bg_lower_type": "image",
+            "bg_lower_image": "455:full",
+            "bg_lower_image_size": "cover",
+            "bg_lower_image_position": "center",
+            "bg_lower_image_repeat": "no-repeat",
+            "bg_upper_type": "color",
+            "bg_upper_color": "rgba(11, 37, 64, 0.88)",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Phase Two",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "A place to gather &",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "proclaim.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A new worship center designed for present and future growth, equipping us to proclaim the Word of God for generations to come.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Seating for 1,200–1,500",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "01",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Seating for 1,200–1,500",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A beautiful, functional and flexible worship space.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.72)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Spacious commons",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "02",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Spacious commons",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "An interior walkway and lobby with a welcoming coffee area, open through the week for connection and fellowship.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.72)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Studio spaces",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "03",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Studio spaces",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "For producing podcasts, music recordings and other multimedia ministry.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.72)",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Spacer",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "40px auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "x",
+                            "_modules": []
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Stats",
+                    "layout_row_layout": "25% 25% 25% 25%",
+                    "layout_row_gap_column": "0px",
+                    "layout_row_gap_row": "0px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "layout_row_border_width": "1px 0px 1px 0px",
+                    "layout_row_border_style": "solid",
+                    "layout_row_border_color": "rgba(255, 255, 255, 0.14)",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Target completion",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "2030",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Target completion",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Seats in the new worship",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px 0px 0px 1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "1,500",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Seats in the new worship center",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Approximate cost",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px 0px 0px 1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "$17–20M",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Approximate cost",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Stat – Debt: we build as funds ",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "36px 20px",
+                            "layout_column_border_width": "0px 0px 0px 1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.14)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "0",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                    "text_line_height": "1",
+                                    "text_letter_spacing": "-0.05em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Debt: we build as funds are secured",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.7)",
+                                    "text_margin": "0.8em 0em 0em 0em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            "50% 50%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "4. How to Participate",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "participate",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "How to Participate",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Your part in the",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "story.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Your involvement makes a difference and strengthens our church for the future.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "25% 25% 25% 25%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Pray",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "heart",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Pray",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Ask the Lord to guide our leaders, unite our church family and provide what's needed.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Give",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "gift",
+                                    "icon_color": "global-color:dh-clay",
+                                    "icon_bg_color": "global-color:dh-clay-soft",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Give",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A one-time gift or regular contributions, above and beyond your regular giving.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Stay informed",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "envelope",
+                                    "icon_color": "global-color:dh-blue",
+                                    "icon_bg_color": "global-color:dh-blue-light",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Stay informed",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Read updates, attend informational meetings and ask questions.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Share",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "icon",
+                                    "_bp_base": "4_4",
+                                    "icon": "users",
+                                    "icon_color": "global-color:dh-clay",
+                                    "icon_bg_color": "global-color:dh-clay-soft",
+                                    "icon_width": "52px",
+                                    "icon_height": "52px",
+                                    "icon_font_size": "22px",
+                                    "icon_border_radius": "999px",
+                                    "icon_margin": "0em 0em 1.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Share",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Tell others what excites you most about this vision.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "50% 50%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Spacer",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "20px auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "x",
+                            "_modules": []
+                        }
+                    ]
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "CTA Band",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "CTA",
+                            "layout_column_flex_align": "center",
+                            "layout_column_padding": "clamp(48px, 7vw, 100px) clamp(24px, 6vw, 90px)",
+                            "layout_column_border_radius": "34px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_advanced": true,
+                            "bg_lower_type": "image",
+                            "bg_lower_image": "459:full",
+                            "bg_lower_image_size": "cover",
+                            "bg_lower_image_position": "center",
+                            "bg_lower_image_repeat": "no-repeat",
+                            "bg_upper_type": "color",
+                            "bg_upper_color": "rgba(11, 37, 64, 0.72)",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "center",
+                                    "layout_div_flex_gap": "0px calc(clamp(36px, 5vw, 72px) * 0.24)",
+                                    "layout_div_width": "100%",
+                                    "layout_div_margin": "0px auto",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Become an Oasis",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(36px, 5vw, 72px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "text_text_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "supporter.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(36px, 5vw, 72px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "text_text_align": "center",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Give online to the Oasis in the Desert fund, one time or recurring.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.3em auto 0em auto",
+                                    "text_max_width": "34em",
+                                    "text_text_align": "center",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "center",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Give to Oasis",
+                                            "anchor_href": "https://deserthills.churchcenter.com/giving/to/campus-expansion",
+                                            "anchor_blank": true,
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Get Campaign Updates",
+                                            "anchor_href": "#newsletter",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "5. FAQs",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "faq",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "FAQ",
+                    "layout_row_layout": "40% 60%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Side (sticky)",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_position": "sticky",
+                                    "layout_div_top": "120px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "FAQs",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "13px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.16em",
+                                            "text_text_color": "global-color:dh-blue",
+                                            "text_margin": "0em 0em 1.25em 0em",
+                                            "text_text_transform": "uppercase",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent Heading",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_flex_align": "baseline",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_gap": "0px calc(clamp(40px, 4.4vw, 64px) * 0.24)",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Heading",
+                                                    "text_content": "Questions you might be",
+                                                    "text_tag": "h2",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.04em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Accent",
+                                                    "text_content": "asking.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "dhAccentSerif01",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_style": "italic",
+                                                    "text_font_size": "calc(clamp(40px, 4.4vw, 64px) * 1.08)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-clay",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "text",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Still wondering about something? Reach out to the church office.",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "19px",
+                                            "text_line_height": "1.65",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_margin": "1.3em 0em 0em 0em",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Buttons",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_gap": "14px",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_margin": "2.2em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "button",
+                                                    "_bp_base": "4_4",
+                                                    "anchor_text_primary_content": "Ask a Question",
+                                                    "anchor_href": "#contact",
+                                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "anchor_primary_font_weight": "fw-bold",
+                                                    "anchor_primary_font_size": "15px",
+                                                    "anchor_primary_letter_spacing": "-0.005em",
+                                                    "anchor_primary_text_color": "global-color:dh-white",
+                                                    "anchor_primary_text_color_alt": "global-color:dh-white",
+                                                    "anchor_bg_color": "global-color:dh-navy",
+                                                    "anchor_bg_color_alt": "global-color:dh-ink",
+                                                    "anchor_padding": "1.1em 1.85em",
+                                                    "anchor_border_radius": "999px",
+                                                    "anchor_text_margin": "0px",
+                                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                                    "anchor_box_shadow_color": "transparent",
+                                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                                    "effects_alt": true,
+                                                    "effects_type_alt": "transform",
+                                                    "effects_transform_alt": "translate(0px, -3px)",
+                                                    "effects_duration": "400ms",
+                                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                                    "anchor_graphic": true,
+                                                    "anchor_graphic_icon": "arrow-right",
+                                                    "anchor_graphic_icon_alt": "arrow-right",
+                                                    "anchor_graphic_icon_font_size": "0.95em",
+                                                    "anchor_graphic_icon_color": "global-color:dh-white",
+                                                    "anchor_graphic_icon_color_alt": "global-color:dh-white",
+                                                    "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                                    "anchor_flex_direction": "row-reverse",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_position": [
+                                            "relative",
+                                            "relative",
+                                            "relative",
+                                            null,
+                                            null
+                                        ],
+                                        "layout_div_top": [
+                                            "auto",
+                                            "auto",
+                                            "auto",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "accordion",
+                                    "_bp_base": "4_4",
+                                    "title": "FAQ Accordion",
+                                    "accordion_grouped": true,
+                                    "accordion_item_spacing": "0px",
+                                    "accordion_item_bg_color": "transparent",
+                                    "accordion_item_border_radius": "0px",
+                                    "accordion_item_box_shadow_dimensions": "!0em 0em 0em 0em",
+                                    "accordion_item_border_width": "0px 0px 1px 0px",
+                                    "accordion_item_border_style": "solid",
+                                    "accordion_item_border_color": "global-color:dh-line",
+                                    "accordion_border_width": "1px 0px 0px 0px",
+                                    "accordion_border_style": "solid",
+                                    "accordion_border_color": "global-color:dh-line",
+                                    "accordion_header_bg_color": "transparent",
+                                    "accordion_header_bg_color_alt": "transparent",
+                                    "accordion_header_padding": "24px 0px",
+                                    "accordion_header_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "accordion_header_font_weight": "fw-bold",
+                                    "accordion_header_font_size": "19px",
+                                    "accordion_header_letter_spacing": "-0.015em",
+                                    "accordion_header_text_color": "global-color:dh-ink",
+                                    "accordion_header_text_color_alt": "global-color:dh-blue",
+                                    "accordion_header_indicator_type": "icon",
+                                    "accordion_header_indicator_icon": "plus",
+                                    "accordion_header_indicator_rotation_end": "45deg",
+                                    "accordion_header_content_reverse": true,
+                                    "accordion_header_content_spacing": "24px",
+                                    "accordion_header_indicator_font_size": "15px",
+                                    "accordion_header_indicator_width": "40px",
+                                    "accordion_header_indicator_height": "40px",
+                                    "accordion_header_indicator_color": "global-color:dh-ink",
+                                    "accordion_header_indicator_color_alt": "global-color:dh-blue",
+                                    "accordion_content_padding": "0px 56px 26px 0px",
+                                    "accordion_content_border_width": "0px",
+                                    "accordion_content_font_family": "H8ac4P2nc985hfvLdT",
+                                    "accordion_content_font_size": "16.5px",
+                                    "accordion_content_line_height": "1.75",
+                                    "accordion_content_text_color": "global-color:dh-muted",
+                                    "_modules": [
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Why are we starting this campaign now?",
+                                            "accordion_item_content": "<p>We have now been on our current campus for three years. Our ministries keep growing and attendance continues to increase, which has meant tight fits in the worship center and creative use of space across campus. On many Sundays we add extra seating to fit everyone.</p>",
+                                            "accordion_item_starts_open": true,
+                                            "title": "Why are we starting this campaign now?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 190
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Why not just add a third service?",
+                                            "accordion_item_content": "<p>Our 90-minute services allow unhurried time for worship, teaching and prayer. A third service would require shortening important elements, which we are not willing to sacrifice. We also experienced the challenges of that approach at our previous campus.</p>",
+                                            "title": "Why not just add a third service?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 191
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Why start with the parking lot?",
+                                            "accordion_item_content": "<p>The parking lot, especially on the east side, urgently needs repair. Completing it now prevents costly rework later and prepares the site for future phases.</p>",
+                                            "title": "Why start with the parking lot?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 192
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Why not renovate and enlarge the current worship center?",
+                                            "accordion_item_content": "<p>We explored it. The current worship center was built in 1983, so a major renovation would mean bringing the whole structure up to today's codes, and finding another place to meet for a year or more. Building new is the more strategic, cost-effective long-term solution.</p>",
+                                            "title": "Why not renovate and enlarge the current worship center?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 193
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Will the current worship center be improved in the meantime?",
+                                            "accordion_item_content": "<p>Yes. In future phases it will become a chapel for weddings, memorials and mid-sized gatherings, with space for classes and Bible studies. Until then we're making strategic updates, including improvements to the overflow areas.</p>",
+                                            "title": "Will the current worship center be improved in the meantime?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 194
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Will we lose parking spaces because of the plaza?",
+                                            "accordion_item_content": "<p>New parking areas will open in other parts of campus as part of Phase One. There may be temporary disruptions during construction, but parking will remain accessible.</p>",
+                                            "title": "Will we lose parking spaces because of the plaza?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 195
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Will we take on debt if fundraising falls short?",
+                                            "accordion_item_content": "<p>No. We are committed to remaining debt-free. Target dates are benchmarks, not fixed deadlines, and we will move forward with each phase only as funding is secured.</p>",
+                                            "title": "Will we take on debt if fundraising falls short?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 196
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Should I shift my regular giving to the campaign?",
+                                            "accordion_item_content": "<p>We encourage you to see the campaign as additional giving rather than a replacement. Gifts to the General Fund sustain day-to-day ministry, while Oasis in the Desert is focused on long-term campus development.</p>",
+                                            "title": "Should I shift my regular giving to the campaign?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 197
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

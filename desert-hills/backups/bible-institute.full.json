@@ -1,0 +1,2400 @@
+{
+    "id": 648,
+    "tree": [
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Hero",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "calc(126px + clamp(64px, 9vw, 150px)) 0px clamp(56px, 7vw, 96px) 0px",
+            "section_bg_advanced": true,
+            "bg_lower_type": "image",
+            "bg_lower_image": "572:full",
+            "bg_lower_image_size": "cover",
+            "bg_lower_image_position": "center",
+            "bg_lower_image_repeat": "no-repeat",
+            "bg_upper_type": "color",
+            "bg_upper_color": "rgba(12, 15, 20, 0.8)",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Text",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Desert Hills Bible Institute",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(46px, 7.4vw, 104px) * 0.24)",
+                                    "layout_div_max_width": "1100px",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Equipping those who",
+                                            "text_tag": "h1",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(46px, 7.4vw, 104px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "will be sent.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(46px, 7.4vw, 104px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Seminary-level theological education within the life of the local church, for men preparing for pastoral ministry and women preparing to minister to women.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "text_max_width": "34em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Apply Today",
+                                            "anchor_href": "#tuition",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "View Courses",
+                                            "anchor_href": "#courses",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "Jump Links",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "12px 0px",
+            "section_border_width": "0px 0px 1px 0px",
+            "section_border_style": "solid",
+            "section_border_color": "global-color:dh-line",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Links",
+                    "layout_row_layout": "25% 75%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "6px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Label",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Bible Institute",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.01em",
+                                    "text_text_color": "global-color:dh-navy",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Links",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Links",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "4px",
+                                    "layout_div_flex_justify": "flex-end",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Overview & Philosophy",
+                                            "anchor_href": "#overview",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Courses",
+                                            "anchor_href": "#courses",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Tuition & Registration",
+                                            "anchor_href": "#tuition",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Schedule & FAQs",
+                                            "anchor_href": "#faq",
+                                            "anchor_primary_font_family": "H8ac4P2nc985hfvLdT",
+                                            "anchor_primary_font_weight": "fw-normal",
+                                            "anchor_primary_font_size": "14px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-muted",
+                                            "anchor_primary_text_color_alt": "global-color:dh-ink",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "0.7em 1.2em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "transparent",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -1px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "0px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(11, 37, 64, 0.25)",
+                                            "anchor_border_color_alt": "global-color:dh-navy",
+                                            "_modules": []
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_flex_justify": [
+                                            null,
+                                            null,
+                                            "flex-start",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "1. Overview & Philosophy",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "overview",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Content",
+                    "layout_row_layout": "50% 50%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-start",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Overview & Philosophy",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(40px, 6vw, 80px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Multiplying",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(40px, 6vw, 80px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "faithful ministers.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(40px, 6vw, 80px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Desert Hills Bible Institute is a theological educational ministry of Desert Hills Bible Church, serving in a specialized capacity beyond the regular preaching of God's Word. Students complete seminary-level study.<br><br>The mission of DHBC has long been to advance Christ's kingdom, to “reach the world,” through multiplication. Part of that multiplication is sending. If DHBC will send disciple-making disciples, a natural way to do it is by equipping those ministers from the resources God has graciously given our church.<br><br>Theological institutions have kept biblical fidelity as long as they stayed closely tied to the faithful local church. DHBI therefore operates under the oversight of DHBC, in accord with its mission and Statement of Faith, because what it produces will be pastors, teachers and missionaries sent from this church.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "17px",
+                                    "text_line_height": "1.7",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_margin": "1.5em 0em 0em 0em",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "470:full",
+                                    "image_alt": "A Bible Institute class in session",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "380px",
+                                    "image_object_fit": "cover",
+                                    "image_outer_border_radius": "28px",
+                                    "image_inner_border_radius": "28px",
+                                    "image_box_shadow_dimensions": "0em 2em 4em -2em",
+                                    "image_box_shadow_color": "rgba(11, 37, 64, 0.35)",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "300px",
+                                            null,
+                                            "400px",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "layout-row",
+                                    "_bp_base": "4_4",
+                                    "title": "Highlights",
+                                    "layout_row_layout": "50% 50%",
+                                    "layout_row_gap_column": "16px",
+                                    "layout_row_gap_row": "16px",
+                                    "layout_row_flex_align": "stretch",
+                                    "layout_row_global_container": false,
+                                    "layout_row_margin": "20px 0px 0px 0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "layout-column",
+                                            "_bp_base": "4_4",
+                                            "title": "Card – Graduate level",
+                                            "layout_column_padding": "26px",
+                                            "layout_column_border_radius": "22px",
+                                            "layout_column_overflow": "hidden",
+                                            "layout_column_bg_color": "global-color:dh-white",
+                                            "layout_column_border_width": "1px",
+                                            "layout_column_border_style": "solid",
+                                            "layout_column_border_color": "global-color:dh-line",
+                                            "layout_column_flex_align": "flex-start",
+                                            "layout_column_flexbox": true,
+                                            "layout_column_flex_direction": "column",
+                                            "layout_column_flex_wrap": false,
+                                            "_modules": [
+                                                {
+                                                    "_type": "icon",
+                                                    "_bp_base": "4_4",
+                                                    "icon": "book-open",
+                                                    "icon_color": "global-color:dh-blue",
+                                                    "icon_bg_color": "global-color:dh-blue-light",
+                                                    "icon_width": "52px",
+                                                    "icon_height": "52px",
+                                                    "icon_font_size": "22px",
+                                                    "icon_border_radius": "999px",
+                                                    "icon_margin": "0em 0em 1.2em 0em",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Graduate level",
+                                                    "text_tag": "h3",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "19px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "-0.02em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_margin": "0em 0em 0.4em 0em",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "text",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "MDiv-level coursework through accredited seminary partners.",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "15px",
+                                                    "text_line_height": "1.65",
+                                                    "text_text_color": "global-color:dh-muted",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "layout-column",
+                                            "_bp_base": "4_4",
+                                            "title": "Card – Church-based",
+                                            "layout_column_padding": "26px",
+                                            "layout_column_border_radius": "22px",
+                                            "layout_column_overflow": "hidden",
+                                            "layout_column_bg_color": "global-color:dh-white",
+                                            "layout_column_border_width": "1px",
+                                            "layout_column_border_style": "solid",
+                                            "layout_column_border_color": "global-color:dh-line",
+                                            "layout_column_flex_align": "flex-start",
+                                            "layout_column_flexbox": true,
+                                            "layout_column_flex_direction": "column",
+                                            "layout_column_flex_wrap": false,
+                                            "_modules": [
+                                                {
+                                                    "_type": "icon",
+                                                    "_bp_base": "4_4",
+                                                    "icon": "users",
+                                                    "icon_color": "global-color:dh-clay",
+                                                    "icon_bg_color": "global-color:dh-clay-soft",
+                                                    "icon_width": "52px",
+                                                    "icon_height": "52px",
+                                                    "icon_font_size": "22px",
+                                                    "icon_border_radius": "999px",
+                                                    "icon_margin": "0em 0em 1.2em 0em",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Church-based",
+                                                    "text_tag": "h3",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "19px",
+                                                    "text_line_height": "1.05",
+                                                    "text_letter_spacing": "-0.02em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "text_margin": "0em 0em 0.4em 0em",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "text",
+                                                    "_bp_base": "4_4",
+                                                    "text_content": "Taught by pastors and faculty who serve in the local church.",
+                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_size": "15px",
+                                                    "text_line_height": "1.65",
+                                                    "text_text_color": "global-color:dh-muted",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_row_layout": [
+                                            "100%",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "2. Courses",
+            "section_bg_color": "global-color:dh-sand",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "courses",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Courses",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Two courses each",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "semester.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-end",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "button",
+                                    "_bp_base": "4_4",
+                                    "anchor_text_primary_content": "Ask About the MDiv Track",
+                                    "anchor_href": "#contact",
+                                    "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "anchor_primary_font_weight": "fw-bold",
+                                    "anchor_primary_font_size": "15px",
+                                    "anchor_primary_letter_spacing": "-0.005em",
+                                    "anchor_primary_text_color": "global-color:dh-white",
+                                    "anchor_primary_text_color_alt": "global-color:dh-white",
+                                    "anchor_bg_color": "global-color:dh-navy",
+                                    "anchor_bg_color_alt": "global-color:dh-ink",
+                                    "anchor_padding": "1.1em 1.85em",
+                                    "anchor_border_radius": "999px",
+                                    "anchor_text_margin": "0px",
+                                    "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                    "anchor_box_shadow_color": "transparent",
+                                    "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                    "effects_alt": true,
+                                    "effects_type_alt": "transform",
+                                    "effects_transform_alt": "translate(0px, -3px)",
+                                    "effects_duration": "400ms",
+                                    "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                    "anchor_graphic": true,
+                                    "anchor_graphic_icon": "arrow-right",
+                                    "anchor_graphic_icon_alt": "arrow-right",
+                                    "anchor_graphic_icon_font_size": "0.95em",
+                                    "anchor_graphic_icon_color": "global-color:dh-white",
+                                    "anchor_graphic_icon_color_alt": "global-color:dh-white",
+                                    "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                    "anchor_flex_direction": "row-reverse",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Cards",
+                    "layout_row_layout": "50% 50%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Hermeneutics",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Spring 2027",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "12px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.04em",
+                                    "text_text_color": "global-color:dh-blue-dark",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "text_bg_color": "global-color:dh-blue-light",
+                                    "text_padding": "0.45em 1em",
+                                    "text_border_radius": "999px",
+                                    "title": "Tag",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Hermeneutics",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Principles and practice of interpreting Scripture faithfully, from grammar and context to genre and application.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Meta",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "8px 18px",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "1em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "January – May",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "calendar",
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.45em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Tuesday evenings",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "clock",
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.45em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Systematic Theology I",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "global-color:dh-white",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "global-color:dh-line",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Spring 2027",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "12px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.04em",
+                                    "text_text_color": "global-color:dh-blue-dark",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "text_bg_color": "global-color:dh-blue-light",
+                                    "text_padding": "0.45em 1em",
+                                    "text_border_radius": "999px",
+                                    "title": "Tag",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Systematic Theology I",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "0em 0em 0.4em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Prolegomena, the doctrine of Scripture and the doctrine of God, studied in light of the whole counsel of God.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Meta",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "8px 18px",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "1em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "January – May",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "calendar",
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.45em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Thursday evenings",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-muted",
+                                            "text_graphic": true,
+                                            "text_graphic_icon": "clock",
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.45em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            "100%",
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Areas",
+                    "layout_row_layout": "100%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "36px auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Areas",
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Areas of study across the track",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "text_margin": "0em 0em 0em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Chips",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "8px",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "1.6em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Old Testament",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "New Testament",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Systematic Theology",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Biblical Languages",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Church History",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Pastoral Ministry",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Preaching",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Biblical Counseling",
+                                            "text_tag": "span",
+                                            "text_font_family": "H8ac4P2nc985hfvLdT",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_size": "14px",
+                                            "text_line_height": "1.05",
+                                            "text_letter_spacing": "0em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "text_bg_color": "global-color:dh-white",
+                                            "text_padding": "0.6em 1.1em",
+                                            "text_border_radius": "999px",
+                                            "text_graphic": false,
+                                            "text_graphic_icon_font_size": "13px",
+                                            "text_graphic_icon_color": "global-color:dh-blue",
+                                            "text_graphic_margin": "0em 0.5em 0em 0em",
+                                            "text_flex_direction": "row",
+                                            "text_flex_align": "center",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "3. Tuition & Registration",
+            "section_bg_color": "global-color:dh-navy",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "tuition",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Heading",
+                    "layout_row_layout": "65% 35%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "flex-end",
+                    "layout_row_global_container": true,
+                    "layout_row_margin": "0px auto clamp(40px, 5vw, 70px) auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Heading",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Tuition & Registration",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-sky",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(38px, 4.6vw, 64px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "How to",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(38px, 4.6vw, 64px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-white",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "apply.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(38px, 4.6vw, 64px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-peach",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Lead",
+                            "layout_column_flex_justify": "flex-end",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A simple, personal process designed to help you and our leadership discern your calling together.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "19px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_max_width": "26em",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Process",
+                    "layout_row_layout": "33.33% 33.33% 33.33%",
+                    "layout_row_gap_column": "20px",
+                    "layout_row_gap_row": "20px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Apply online",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "01",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Apply online",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Complete the DHBI application, including your testimony, ministry goals and pastoral reference.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.72)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Meet with the director",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "02",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Meet with the director",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "A conversation with Toby Jennings about your calling, schedule and the right starting point.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.72)",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Card – Register & enroll",
+                            "layout_column_padding": "34px",
+                            "layout_column_border_radius": "22px",
+                            "layout_column_overflow": "hidden",
+                            "layout_column_bg_color": "rgba(255, 255, 255, 0.06)",
+                            "layout_column_border_width": "1px",
+                            "layout_column_border_style": "solid",
+                            "layout_column_border_color": "rgba(255, 255, 255, 0.12)",
+                            "layout_column_flex_align": "flex-start",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "03",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "0.06em",
+                                    "text_text_color": "global-color:dh-clay",
+                                    "text_margin": "0em 0em 1.1em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Register & enroll",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "24px",
+                                    "text_line_height": "1.15",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "text_margin": "0em 0em 0.5em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Register for the semester's courses and receive your syllabus, reading list and tuition details.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.72)",
+                                    "_modules": []
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Tuition",
+                    "layout_row_layout": "60% 40%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_padding": "clamp(28px, 4vw, 48px)",
+                    "layout_row_border_radius": "28px",
+                    "layout_row_bg_color": "rgba(255, 255, 255, 0.06)",
+                    "layout_row_border_width": "1px",
+                    "layout_row_border_style": "solid",
+                    "layout_row_border_color": "rgba(255, 255, 255, 0.12)",
+                    "layout_row_margin": "20px auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Text",
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Tuition",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "28px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.03em",
+                                    "text_text_color": "global-color:dh-white",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Tuition is charged per course and kept affordable as a ministry of the church. Books and materials are additional. Full tuition details are shared with accepted students.",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "16.5px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "rgba(255, 255, 255, 0.78)",
+                                    "text_margin": "0.6em 0em 0em 0em",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Buttons",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flex_align": "flex-end",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "0px",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Apply Today",
+                                            "anchor_href": "https://deserthillschurch.com/dhbi-application/",
+                                            "anchor_blank": true,
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-navy",
+                                            "anchor_primary_text_color_alt": "global-color:dh-navy",
+                                            "anchor_bg_color": "global-color:dh-white",
+                                            "anchor_bg_color_alt": "global-color:dh-sand",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-navy",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-navy",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Read the Philosophy",
+                                            "anchor_href": "#overview",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-peach",
+                                            "anchor_bg_color": "transparent",
+                                            "anchor_bg_color_alt": "rgba(255, 255, 255, 0.12)",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(0, 0, 0, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_border_width": "1.5px",
+                                            "anchor_border_style": "solid",
+                                            "anchor_border_color": "rgba(255, 255, 255, 0.4)",
+                                            "anchor_border_color_alt": "global-color:dh-white",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "_type": "section",
+            "_bp_base": "4_4",
+            "title": "4. Schedule & FAQs",
+            "section_bg_color": "global-color:dh-white",
+            "section_padding": "clamp(88px, 11vw, 150px) 0px clamp(88px, 11vw, 150px) 0px",
+            "id": "faq",
+            "_modules": [
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "FAQ",
+                    "layout_row_layout": "40% 60%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "stretch",
+                    "layout_row_global_container": true,
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Left",
+                            "_modules": [
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Side (sticky)",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "column",
+                                    "layout_div_position": "sticky",
+                                    "layout_div_top": "120px",
+                                    "layout_div_width": "100%",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "text_content": "Schedule & FAQs",
+                                            "text_tag": "span",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "13px",
+                                            "text_line_height": "1.2",
+                                            "text_letter_spacing": "0.16em",
+                                            "text_text_color": "global-color:dh-blue",
+                                            "text_margin": "0em 0em 1.25em 0em",
+                                            "text_text_transform": "uppercase",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent Heading",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "row",
+                                            "layout_div_flex_wrap": true,
+                                            "layout_div_flex_align": "baseline",
+                                            "layout_div_flex_justify": "flex-start",
+                                            "layout_div_flex_gap": "0px calc(clamp(40px, 4.4vw, 64px) * 0.24)",
+                                            "_modules": [
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Heading",
+                                                    "text_content": "Good",
+                                                    "text_tag": "h2",
+                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                    "text_font_weight": "fw-bold",
+                                                    "text_font_size": "clamp(40px, 4.4vw, 64px)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.04em",
+                                                    "text_text_color": "global-color:dh-ink",
+                                                    "_modules": []
+                                                },
+                                                {
+                                                    "_type": "headline",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Accent",
+                                                    "text_content": "questions.",
+                                                    "text_tag": "span",
+                                                    "text_font_family": "dhAccentSerif01",
+                                                    "text_font_weight": "fw-normal",
+                                                    "text_font_style": "italic",
+                                                    "text_font_size": "calc(clamp(40px, 4.4vw, 64px) * 1.08)",
+                                                    "text_line_height": "1.04",
+                                                    "text_letter_spacing": "-0.01em",
+                                                    "text_text_color": "global-color:dh-clay",
+                                                    "_modules": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "_type": "layout-div",
+                                            "_bp_base": "4_4",
+                                            "title": "Schedule Table",
+                                            "layout_div_flexbox": true,
+                                            "layout_div_flex_direction": "column",
+                                            "layout_div_width": "100%",
+                                            "layout_div_margin": "2em 0em 0em 0em",
+                                            "_modules": [
+                                                {
+                                                    "_type": "layout-row",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Table Header",
+                                                    "layout_row_layout": "50% 50%",
+                                                    "layout_row_gap_column": "16px",
+                                                    "layout_row_gap_row": "40px",
+                                                    "layout_row_flex_align": "center",
+                                                    "layout_row_global_container": true,
+                                                    "layout_row_padding": "0px 0px 14px 0px",
+                                                    "layout_row_border_width": "0px 0px 1px 0px",
+                                                    "layout_row_border_style": "solid",
+                                                    "layout_row_border_color": "global-color:dh-line",
+                                                    "hide_bp": "xs",
+                                                    "_modules": [
+                                                        {
+                                                            "_type": "layout-column",
+                                                            "_bp_base": "4_4",
+                                                            "title": "Term",
+                                                            "_modules": [
+                                                                {
+                                                                    "_type": "headline",
+                                                                    "_bp_base": "4_4",
+                                                                    "text_content": "Term",
+                                                                    "text_tag": "span",
+                                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                                    "text_font_weight": "fw-bold",
+                                                                    "text_font_size": "12px",
+                                                                    "text_line_height": "1.05",
+                                                                    "text_letter_spacing": "0.12em",
+                                                                    "text_text_color": "global-color:dh-muted",
+                                                                    "text_text_transform": "uppercase",
+                                                                    "_modules": []
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "_type": "layout-column",
+                                                            "_bp_base": "4_4",
+                                                            "title": "Dates",
+                                                            "_modules": [
+                                                                {
+                                                                    "_type": "headline",
+                                                                    "_bp_base": "4_4",
+                                                                    "text_content": "Dates",
+                                                                    "text_tag": "span",
+                                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                                    "text_font_weight": "fw-bold",
+                                                                    "text_font_size": "12px",
+                                                                    "text_line_height": "1.05",
+                                                                    "text_letter_spacing": "0.12em",
+                                                                    "text_text_color": "global-color:dh-muted",
+                                                                    "text_text_transform": "uppercase",
+                                                                    "_modules": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "_bp_data4_4": {
+                                                        "layout_row_layout": [
+                                                            "100%",
+                                                            null,
+                                                            null,
+                                                            null,
+                                                            null
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "_type": "layout-row",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Table Row",
+                                                    "layout_row_layout": "50% 50%",
+                                                    "layout_row_gap_column": "16px",
+                                                    "layout_row_gap_row": "4px",
+                                                    "layout_row_flex_align": "flex-start",
+                                                    "layout_row_global_container": true,
+                                                    "layout_row_padding": "20px 0px",
+                                                    "layout_row_border_width": "0px 0px 1px 0px",
+                                                    "layout_row_border_style": "solid",
+                                                    "layout_row_border_color": "global-color:dh-line",
+                                                    "_modules": [
+                                                        {
+                                                            "_type": "layout-column",
+                                                            "_bp_base": "4_4",
+                                                            "title": "Cell",
+                                                            "_modules": [
+                                                                {
+                                                                    "_type": "headline",
+                                                                    "_bp_base": "4_4",
+                                                                    "text_content": "Fall semester",
+                                                                    "text_tag": "span",
+                                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                                    "text_font_weight": "fw-bold",
+                                                                    "text_font_size": "16px",
+                                                                    "text_line_height": "1.4",
+                                                                    "text_letter_spacing": "-0.01em",
+                                                                    "text_text_color": "global-color:dh-ink",
+                                                                    "text_subheadline": true,
+                                                                    "text_subheadline_content": "Applications due July 15",
+                                                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                                                    "text_subheadline_font_weight": "fw-normal",
+                                                                    "text_subheadline_font_size": "14px",
+                                                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                                                    "text_subheadline_spacing": "0.25em",
+                                                                    "text_subheadline_line_height": "1.5",
+                                                                    "text_flex_align": "flex-start",
+                                                                    "_modules": []
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "_type": "layout-column",
+                                                            "_bp_base": "4_4",
+                                                            "title": "Cell",
+                                                            "_modules": [
+                                                                {
+                                                                    "_type": "text",
+                                                                    "_bp_base": "4_4",
+                                                                    "text_content": "Late August – December",
+                                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                                    "text_font_weight": "fw-normal",
+                                                                    "text_font_size": "16px",
+                                                                    "text_line_height": "1.65",
+                                                                    "text_text_color": "global-color:dh-ink",
+                                                                    "_modules": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "_bp_data4_4": {
+                                                        "layout_row_layout": [
+                                                            "100%",
+                                                            null,
+                                                            null,
+                                                            null,
+                                                            null
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "_type": "layout-row",
+                                                    "_bp_base": "4_4",
+                                                    "title": "Table Row",
+                                                    "layout_row_layout": "50% 50%",
+                                                    "layout_row_gap_column": "16px",
+                                                    "layout_row_gap_row": "4px",
+                                                    "layout_row_flex_align": "flex-start",
+                                                    "layout_row_global_container": true,
+                                                    "layout_row_padding": "20px 0px",
+                                                    "layout_row_border_width": "0px 0px 1px 0px",
+                                                    "layout_row_border_style": "solid",
+                                                    "layout_row_border_color": "global-color:dh-line",
+                                                    "_modules": [
+                                                        {
+                                                            "_type": "layout-column",
+                                                            "_bp_base": "4_4",
+                                                            "title": "Cell",
+                                                            "_modules": [
+                                                                {
+                                                                    "_type": "headline",
+                                                                    "_bp_base": "4_4",
+                                                                    "text_content": "Spring semester",
+                                                                    "text_tag": "span",
+                                                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                                                    "text_font_weight": "fw-bold",
+                                                                    "text_font_size": "16px",
+                                                                    "text_line_height": "1.4",
+                                                                    "text_letter_spacing": "-0.01em",
+                                                                    "text_text_color": "global-color:dh-ink",
+                                                                    "text_subheadline": true,
+                                                                    "text_subheadline_content": "Applications due December 1",
+                                                                    "text_subheadline_font_family": "H8ac4P2nc985hfvLdT",
+                                                                    "text_subheadline_font_weight": "fw-normal",
+                                                                    "text_subheadline_font_size": "14px",
+                                                                    "text_subheadline_text_color": "global-color:dh-muted",
+                                                                    "text_subheadline_spacing": "0.25em",
+                                                                    "text_subheadline_line_height": "1.5",
+                                                                    "text_flex_align": "flex-start",
+                                                                    "_modules": []
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "_type": "layout-column",
+                                                            "_bp_base": "4_4",
+                                                            "title": "Cell",
+                                                            "_modules": [
+                                                                {
+                                                                    "_type": "text",
+                                                                    "_bp_base": "4_4",
+                                                                    "text_content": "January – May",
+                                                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                                                    "text_font_weight": "fw-normal",
+                                                                    "text_font_size": "16px",
+                                                                    "text_line_height": "1.65",
+                                                                    "text_text_color": "global-color:dh-ink",
+                                                                    "_modules": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "_bp_data4_4": {
+                                                        "layout_row_layout": [
+                                                            "100%",
+                                                            null,
+                                                            null,
+                                                            null,
+                                                            null
+                                                        ]
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "_bp_data4_4": {
+                                        "layout_div_position": [
+                                            "relative",
+                                            "relative",
+                                            "relative",
+                                            null,
+                                            null
+                                        ],
+                                        "layout_div_top": [
+                                            "auto",
+                                            "auto",
+                                            "auto",
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Right",
+                            "_modules": [
+                                {
+                                    "_type": "accordion",
+                                    "_bp_base": "4_4",
+                                    "title": "FAQ Accordion",
+                                    "accordion_grouped": true,
+                                    "accordion_item_spacing": "0px",
+                                    "accordion_item_bg_color": "transparent",
+                                    "accordion_item_border_radius": "0px",
+                                    "accordion_item_box_shadow_dimensions": "!0em 0em 0em 0em",
+                                    "accordion_item_border_width": "0px 0px 1px 0px",
+                                    "accordion_item_border_style": "solid",
+                                    "accordion_item_border_color": "global-color:dh-line",
+                                    "accordion_border_width": "1px 0px 0px 0px",
+                                    "accordion_border_style": "solid",
+                                    "accordion_border_color": "global-color:dh-line",
+                                    "accordion_header_bg_color": "transparent",
+                                    "accordion_header_bg_color_alt": "transparent",
+                                    "accordion_header_padding": "24px 0px",
+                                    "accordion_header_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "accordion_header_font_weight": "fw-bold",
+                                    "accordion_header_font_size": "19px",
+                                    "accordion_header_letter_spacing": "-0.015em",
+                                    "accordion_header_text_color": "global-color:dh-ink",
+                                    "accordion_header_text_color_alt": "global-color:dh-blue",
+                                    "accordion_header_indicator_type": "icon",
+                                    "accordion_header_indicator_icon": "plus",
+                                    "accordion_header_indicator_rotation_end": "45deg",
+                                    "accordion_header_content_reverse": true,
+                                    "accordion_header_content_spacing": "24px",
+                                    "accordion_header_indicator_font_size": "15px",
+                                    "accordion_header_indicator_width": "40px",
+                                    "accordion_header_indicator_height": "40px",
+                                    "accordion_header_indicator_color": "global-color:dh-ink",
+                                    "accordion_header_indicator_color_alt": "global-color:dh-blue",
+                                    "accordion_content_padding": "0px 56px 26px 0px",
+                                    "accordion_content_border_width": "0px",
+                                    "accordion_content_font_family": "H8ac4P2nc985hfvLdT",
+                                    "accordion_content_font_size": "16.5px",
+                                    "accordion_content_line_height": "1.75",
+                                    "accordion_content_text_color": "global-color:dh-muted",
+                                    "_modules": [
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Must I be pursuing vocational ministry?",
+                                            "accordion_item_content": "<p>DHBI is designed for men preparing for pastoral ministry and women preparing to minister to women. If you're unsure about your calling, the director would be glad to talk it through with you.</p>",
+                                            "accordion_item_starts_open": true,
+                                            "title": "Must I be pursuing vocational ministry?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 133
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "How is DHBI different from Equip Groups?",
+                                            "accordion_item_content": "<p>Equip Groups are Sunday-morning classes open to everyone. DHBI is graduate-level coursework with reading, assignments and evaluation, taken through accredited seminary partners.</p>",
+                                            "title": "How is DHBI different from Equip Groups?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 134
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Can I take just one course?",
+                                            "accordion_item_content": "<p>Some courses may be open to students who aren't pursuing the full track. Contact the director to ask about a specific course.</p>",
+                                            "title": "Can I take just one course?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 135
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Where does instruction take place?",
+                                            "accordion_item_content": "<p>Classes meet on the Desert Hills campus, with library resources available on site.</p>",
+                                            "title": "Where does instruction take place?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 136
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Is DHBI accredited?",
+                                            "accordion_item_content": "<p>DHBI provides graduate- and MDiv-level training through accredited seminary partners. Ask the director for current partner details.</p>",
+                                            "title": "Is DHBI accredited?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 137
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "Who are the faculty?",
+                                            "accordion_item_content": "<p>DHBI is led by Director Toby Jennings, with courses taught by qualified pastors and teachers who serve in the local church.</p>",
+                                            "title": "Who are the faculty?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 138
+                                        },
+                                        {
+                                            "_type": "accordion-item",
+                                            "_bp_base": "4_4",
+                                            "accordion_item_header_content": "May I contribute to this ministry?",
+                                            "accordion_item_content": "<p>Yes. Gifts toward DHBI help train pastors, teachers and missionaries. <a href=\"/give/\">Give to DHBI →</a></p>",
+                                            "title": "May I contribute to this ministry?",
+                                            "_modules": [],
+                                            "_region": "content",
+                                            "_id": 139
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            null,
+                            null,
+                            "100%",
+                            null,
+                            null
+                        ]
+                    }
+                },
+                {
+                    "_type": "layout-row",
+                    "_bp_base": "4_4",
+                    "title": "Director",
+                    "layout_row_layout": "33.33% 66.67%",
+                    "layout_row_gap_column": "clamp(32px, 5vw, 80px)",
+                    "layout_row_gap_row": "40px",
+                    "layout_row_flex_align": "center",
+                    "layout_row_global_container": true,
+                    "layout_row_padding": "clamp(24px, 3vw, 40px)",
+                    "layout_row_bg_color": "global-color:dh-sand",
+                    "layout_row_border_radius": "30px",
+                    "layout_row_margin": "clamp(56px, 7vw, 90px) auto 0px auto",
+                    "_modules": [
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "Person – Toby Jennings",
+                            "_modules": [
+                                {
+                                    "_type": "image",
+                                    "_bp_base": "4_4",
+                                    "image_src": "598:full",
+                                    "image_alt": "Toby Jennings",
+                                    "image_display": "block",
+                                    "image_styled_width": "100%",
+                                    "image_styled_height": "320px",
+                                    "image_object_fit": "cover",
+                                    "image_object_position": "50% 30%",
+                                    "image_outer_border_radius": "22px",
+                                    "image_inner_border_radius": "22px",
+                                    "_modules": [],
+                                    "_bp_data4_4": {
+                                        "image_styled_height": [
+                                            "220px",
+                                            null,
+                                            null,
+                                            null,
+                                            null
+                                        ]
+                                    }
+                                },
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Toby Jennings",
+                                    "text_tag": "h3",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "20px",
+                                    "text_line_height": "1.05",
+                                    "text_letter_spacing": "-0.02em",
+                                    "text_text_color": "global-color:dh-ink",
+                                    "text_margin": "1em 0em 0.2em 0em",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "text",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Desert Hills Bible Institute Director",
+                                    "text_font_family": "H8ac4P2nc985hfvLdT",
+                                    "text_font_weight": "fw-normal",
+                                    "text_font_size": "15px",
+                                    "text_line_height": "1.65",
+                                    "text_text_color": "global-color:dh-muted",
+                                    "_modules": []
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "layout-column",
+                            "_bp_base": "4_4",
+                            "title": "CTA",
+                            "layout_column_flex_justify": "center",
+                            "layout_column_flexbox": true,
+                            "layout_column_flex_direction": "column",
+                            "layout_column_flex_wrap": false,
+                            "_modules": [
+                                {
+                                    "_type": "headline",
+                                    "_bp_base": "4_4",
+                                    "text_content": "Questions?",
+                                    "text_tag": "span",
+                                    "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                    "text_font_weight": "fw-bold",
+                                    "text_font_size": "13px",
+                                    "text_line_height": "1.2",
+                                    "text_letter_spacing": "0.16em",
+                                    "text_text_color": "global-color:dh-blue",
+                                    "text_margin": "0em 0em 1.25em 0em",
+                                    "text_text_transform": "uppercase",
+                                    "_modules": []
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Accent Heading",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_flex_align": "baseline",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_gap": "0px calc(clamp(32px, 4vw, 52px) * 0.24)",
+                                    "_modules": [
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Heading",
+                                            "text_content": "Talk with the",
+                                            "text_tag": "h2",
+                                            "text_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "text_font_weight": "fw-bold",
+                                            "text_font_size": "clamp(32px, 4vw, 52px)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.04em",
+                                            "text_text_color": "global-color:dh-ink",
+                                            "_modules": []
+                                        },
+                                        {
+                                            "_type": "headline",
+                                            "_bp_base": "4_4",
+                                            "title": "Accent",
+                                            "text_content": "director.",
+                                            "text_tag": "span",
+                                            "text_font_family": "dhAccentSerif01",
+                                            "text_font_weight": "fw-normal",
+                                            "text_font_style": "italic",
+                                            "text_font_size": "calc(clamp(32px, 4vw, 52px) * 1.08)",
+                                            "text_line_height": "1.04",
+                                            "text_letter_spacing": "-0.01em",
+                                            "text_text_color": "global-color:dh-clay",
+                                            "_modules": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "_type": "layout-div",
+                                    "_bp_base": "4_4",
+                                    "title": "Buttons",
+                                    "layout_div_flexbox": true,
+                                    "layout_div_flex_direction": "row",
+                                    "layout_div_flex_gap": "14px",
+                                    "layout_div_flex_justify": "flex-start",
+                                    "layout_div_flex_wrap": true,
+                                    "layout_div_margin": "2.2em 0em 0em 0em",
+                                    "_modules": [
+                                        {
+                                            "_type": "button",
+                                            "_bp_base": "4_4",
+                                            "anchor_text_primary_content": "Contact DHBI",
+                                            "anchor_href": "#contact",
+                                            "anchor_primary_font_family": "GhSmfsWPTjG6E6omNz",
+                                            "anchor_primary_font_weight": "fw-bold",
+                                            "anchor_primary_font_size": "15px",
+                                            "anchor_primary_letter_spacing": "-0.005em",
+                                            "anchor_primary_text_color": "global-color:dh-white",
+                                            "anchor_primary_text_color_alt": "global-color:dh-white",
+                                            "anchor_bg_color": "global-color:dh-navy",
+                                            "anchor_bg_color_alt": "global-color:dh-ink",
+                                            "anchor_padding": "1.1em 1.85em",
+                                            "anchor_border_radius": "999px",
+                                            "anchor_text_margin": "0px",
+                                            "anchor_box_shadow_dimensions": "0em 0.85em 1.6em -0.85em",
+                                            "anchor_box_shadow_color": "transparent",
+                                            "anchor_box_shadow_color_alt": "rgba(11, 37, 64, 0.35)",
+                                            "effects_alt": true,
+                                            "effects_type_alt": "transform",
+                                            "effects_transform_alt": "translate(0px, -3px)",
+                                            "effects_duration": "400ms",
+                                            "effects_timing_function": "cubic-bezier(0.22, 1, 0.36, 1)",
+                                            "anchor_graphic": true,
+                                            "anchor_graphic_icon": "arrow-right",
+                                            "anchor_graphic_icon_alt": "arrow-right",
+                                            "anchor_graphic_icon_font_size": "0.95em",
+                                            "anchor_graphic_icon_color": "global-color:dh-white",
+                                            "anchor_graphic_icon_color_alt": "global-color:dh-white",
+                                            "anchor_graphic_margin": "0em 0em 0em 0.6em",
+                                            "anchor_flex_direction": "row-reverse",
+                                            "_modules": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "_bp_data4_4": {
+                        "layout_row_layout": [
+                            "100%",
+                            null,
+                            null,
+                            null,
+                            null
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}

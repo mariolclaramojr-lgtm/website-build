@@ -1,0 +1,20 @@
+/* Trademark redesign — black header PREVIEW (draft pages only).
+   When approved, these colours move into the Main Header itself and this block is deleted. */
+.x-masthead .x-bar{background-color:#000!important;box-shadow:none!important;border-color:#000!important}
+.x-masthead .x-bar .x-image img{filter:invert(1)}
+.x-masthead .x-bar .x-menu > li > .x-anchor-menu-item .x-anchor-text-primary{color:#fff!important}
+.x-masthead .x-bar .x-menu > li > .x-anchor-menu-item:hover .x-anchor-text-primary,
+.x-masthead .x-bar .x-menu > li.current-menu-item > .x-anchor-menu-item .x-anchor-text-primary{color:#A9D8F0!important}
+.x-masthead .x-bar .x-anchor-button,
+.x-masthead .x-bar .x-anchor-toggle{background-color:transparent!important;border:1px solid rgba(255,255,255,.55)!important;box-shadow:none!important}
+.x-masthead .x-bar .x-anchor-button:hover,
+.x-masthead .x-bar .x-anchor-toggle:hover{background-color:#fff!important}
+.x-masthead .x-bar .x-anchor-button .x-anchor-text-primary,
+.x-masthead .x-bar .x-anchor-toggle .x-anchor-text-primary{color:#fff!important}
+.x-masthead .x-bar .x-anchor-button:hover .x-anchor-text-primary,
+.x-masthead .x-bar .x-anchor-toggle:hover .x-anchor-text-primary{color:#000!important}
+.x-masthead .x-bar .x-anchor-toggle .x-graphic-icon,
+.x-masthead .x-bar .x-anchor-toggle svg{color:#fff!important;fill:#fff!important}
+.x-masthead .x-bar .x-toggle-burger{background-color:transparent!important}
+.x-masthead .x-bar .x-toggle-burger > span{background-color:#fff!important}
+.x-masthead .x-bar .x-anchor-toggle:hover .x-toggle-burger > span{background-color:#000!important}

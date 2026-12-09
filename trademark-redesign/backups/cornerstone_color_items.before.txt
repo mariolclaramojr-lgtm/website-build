@@ -1,0 +1,1 @@
+[{\"value\":\"#000000\",\"title\":\"Color 1\",\"_id\":\"4kO36AN29UNWdaZDll\"},{\"value\":\"#fefefe\",\"title\":\"Color 2\",\"_id\":\"lxjFZKPOaGWvUCNnIA\"},{\"value\":\"#A9D8F0\",\"title\":\"Color 3\",\"_id\":\"PH7hWnwaPcDGCiYGU7\"},{\"value\":\"#D94B3D\",\"title\":\"Color 4\",\"_id\":\"VCUp2NUrjxHE1vWC4k\"},{\"value\":\"#111111\",\"title\":\"ink\",\"_id\":\"wLQ1ZN7ri9aDj9unaA\"}]
